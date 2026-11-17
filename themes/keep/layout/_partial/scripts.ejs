@@ -22,6 +22,12 @@ window.STAMP_SRC = <%- JSON.stringify((theme.style && theme.style.stamp) || '/im
     'js/invest-table-scale.js',
 ]) %>
 
+<!-- ai coding: 按文章标识识别书单页并加载实物书架样式和交互脚本 2026/11/16: 17:34 -->
+<% if (page.slug === 'Read' || page.path === 'Read/' || page.path === 'Read/index.html') { %>
+    <link rel="stylesheet" href="<%- url_for('css/bookshelf.css') %>">
+    <%- __js('js/bookshelf.js') %>
+<% } %>
+
 <% if (theme.local_search.enable) { %>
     <%- __js('js/local-search.js') %>
 <% } %>

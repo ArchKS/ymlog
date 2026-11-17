@@ -1,0 +1,54 @@
+[
+  {
+    "i": 0,
+    "url": "https://www.unionbook.com.sg/zh/products/9789811853029",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "i": 1,
+    "url": "https://www.dushu.com/book/13175079/",
+    "title": "寻宝秘笈 境外矿产勘查 - 读书网|dushu.com",
+    "og_images": []
+  },
+  {
+    "i": 2,
+    "url": "https://www.dushu.com/book/10747984/",
+    "title": "中国证券市场批判：一个盛世下的金融寓言 - 读书网|dushu.com",
+    "og_images": []
+  },
+  {
+    "i": 3,
+    "url": "https://m.bookschina.com/8262149.htm",
+    "title": "会员登录 - 中图网",
+    "og_images": []
+  },
+  {
+    "i": 4,
+    "url": "https://book.douban.com/subject/26358781/",
+    "title": "万物枯荣 (豆瓣)",
+    "og_images": [
+      "https://img3.doubanio.com/view/subject/l/public/s28040920.jpg"
+    ]
+  },
+  {
+    "i": 5,
+    "url": "https://book.douban.com/subject/26377923/",
+    "title": "巫师简史 (豆瓣)",
+    "og_images": [
+      "https://img2.doubanio.com/view/subject/l/public/s28333801.jpg"
+    ]
+  },
+  {
+    "i": 6,
+    "url": "https://book.douban.com/subject/36109921/",
+    "title": "制药巨擘的成功密码 (豆瓣)",
+    "og_images": [
+      "https://img3.doubanio.com/view/subject/l/public/s34330477.jpg"
+    ]
+  },
+  {
+    "i": 7,
+    "url": "https://www.porchlightbooks.com/products/anatomy-of-the-swipe-ahmed-siddiqui-9781641374477",
+    "error": "HTTP Error 429: Too Many Requests"
+  }
+]

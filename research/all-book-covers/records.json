@@ -1,0 +1,4887 @@
+[
+  {
+    "id": "b01",
+    "title": "论美国的民主",
+    "author": "托克维尔",
+    "key": "论美国的民主|托克维尔",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "托克维尔",
+        "category": "政治",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "1.12~1.26",
+        "duration": "7:37",
+        "words": "16.3",
+        "line": 25
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b02",
+    "title": "善战",
+    "author": "墨子连山",
+    "key": "善战|墨子连山",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "墨子连山",
+        "category": "哲学",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "4.29～5.23",
+        "duration": "4:00",
+        "words": "12.8",
+        "line": 33
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b03",
+    "title": "癌症传",
+    "author": "悉达多·穆克吉",
+    "key": "癌症传|悉达多穆克吉",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "悉达多·穆克吉",
+        "category": "医学",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "10.30～11.2",
+        "duration": "12:12",
+        "words": "39.5",
+        "line": 43
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b04",
+    "title": "昨日的世界：一个欧洲人的回忆",
+    "author": "茨威格",
+    "key": "昨日的世界一个欧洲人的回忆|茨威格",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "茨威格",
+        "category": "传记",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "3.25～7.2",
+        "duration": "2:56",
+        "words": "30.1",
+        "line": 56
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b05",
+    "title": "简单的激情",
+    "author": "安妮·埃尔诺",
+    "key": "简单的激情|安妮埃尔诺",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "安妮·埃尔诺",
+        "category": "文学",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "6.17～6.18",
+        "duration": "1:19",
+        "words": "2.1",
+        "line": 60
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b06",
+    "title": "美国反对美国",
+    "author": "王沪宁",
+    "key": "美国反对美国|王沪宁",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "王沪宁",
+        "category": "政治",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "6.20～6.25",
+        "duration": "7:54",
+        "words": "22.8",
+        "line": 61
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b07",
+    "title": "当下的力量",
+    "author": "Eckhart Tolle",
+    "key": "当下的力量|eckharttolle",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "Eckhart Tolle",
+        "category": "灵",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "6.21～7.30",
+        "duration": "6:27",
+        "words": "11.5",
+        "line": 66
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b08",
+    "title": "以日为鉴",
+    "author": "Bodden",
+    "key": "以日为鉴|bodden",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "Bodden",
+        "category": "社会",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "9.18～9.20",
+        "duration": "5:13",
+        "words": "13.4",
+        "line": 70
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b09",
+    "title": "走出戈壁",
+    "author": "单伟建",
+    "key": "走出戈壁|单伟建",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "单伟建",
+        "category": "传记",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "9.22～9.27",
+        "duration": "8:45",
+        "words": "29.1",
+        "line": 71
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b10",
+    "title": "澄明之境",
+    "author": "青泽",
+    "key": "澄明之境|青泽",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "青泽",
+        "category": "投资",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "9.27～9.29",
+        "duration": "1:46",
+        "words": "10.6",
+        "line": 72
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b11",
+    "title": "识人九段",
+    "author": "姜振宇",
+    "key": "识人九段|姜振宇",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "姜振宇",
+        "category": "心理学",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "10.7～10.9",
+        "duration": "4:02",
+        "words": "16.4",
+        "line": 74
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b12",
+    "title": "一个美国资本家的成长：沃伦巴菲特传",
+    "author": "罗杰·洛温斯坦",
+    "key": "一个美国资本家的成长沃伦巴菲特传|罗杰洛温斯坦",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "罗杰·洛温斯坦",
+        "category": "传记",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "11.30～12.15",
+        "duration": "4:04",
+        "words": "31.0",
+        "line": 78
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b13",
+    "title": "知鱼之乐",
+    "author": "王东岳",
+    "key": "知鱼之乐|王东岳",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "王东岳",
+        "category": "哲学",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "3.11～7.8",
+        "duration": "",
+        "words": "",
+        "line": 99
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b14",
+    "title": "思考，快与慢",
+    "author": "Daniel Kahneman",
+    "key": "思考快与慢|danielkahneman",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "Daniel Kahneman",
+        "category": "心理学",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "7.6",
+        "duration": "",
+        "words": "32.9",
+        "line": 112
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b15",
+    "title": "可能性的艺术：比较政治学30讲",
+    "author": "刘瑜",
+    "key": "可能性的艺术比较政治学30讲|刘瑜",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "刘瑜",
+        "category": "政治",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "8.12～9.9",
+        "duration": "12:28",
+        "words": "21.9",
+        "line": 117
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b16",
+    "title": "活在此时此刻",
+    "author": "一行禅师",
+    "key": "活在此时此刻|一行禅师",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "一行禅师",
+        "category": "灵",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "10.3～10.16",
+        "duration": "1:54",
+        "words": "6.9",
+        "line": 120
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b18",
+    "title": "认知觉醒",
+    "author": "周岭",
+    "key": "认知觉醒|周岭",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "周岭",
+        "category": "心理学",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "7.3～10.29",
+        "duration": "2:48",
+        "words": "12.7",
+        "line": 125
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b19",
+    "title": "朱江洪传记",
+    "author": "朱江洪",
+    "key": "朱江洪传记|朱江洪",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "朱江洪",
+        "category": "传记",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "",
+        "duration": "",
+        "words": "17.3",
+        "line": 147
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b24",
+    "title": "伟大的博弈",
+    "author": "John Steele Gordon",
+    "key": "伟大的博弈|johnsteelegordon",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "John Steele Gordon",
+        "category": "历史",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "2022.7.26～2023.2.21",
+        "duration": "2:43",
+        "words": "34.2",
+        "line": 150
+      },
+      {
+        "year": "2022",
+        "author": "John Steele Gordon",
+        "category": "投资",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "2.10～2.15",
+        "duration": "10:01",
+        "words": "28.1",
+        "line": 200
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b20",
+    "title": "熊市·价值投资的春天",
+    "author": "董宝珍",
+    "key": "熊市价值投资的春天|董宝珍",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "董宝珍",
+        "category": "投资",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 152
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b22",
+    "title": "小镇喧嚣：一个乡镇政治运作的演绎与阐释",
+    "author": "吴毅",
+    "key": "小镇喧嚣一个乡镇政治运作的演绎与阐释|吴毅",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "吴毅",
+        "category": "政治",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "10.16～10.18",
+        "duration": "1:26",
+        "words": "39.3",
+        "line": 170
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b25",
+    "title": "幸福之路",
+    "author": "罗素",
+    "key": "幸福之路|罗素",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "罗素",
+        "category": "哲学",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 249
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b26",
+    "title": "浪潮之巅",
+    "author": "吴军",
+    "key": "浪潮之巅|吴军",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "吴军",
+        "category": "历史",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 251
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b27",
+    "title": "命若琴弦",
+    "author": "史铁生",
+    "key": "命若琴弦|史铁生",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "史铁生",
+        "category": "文学",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 252
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b28",
+    "title": "全球科技通史",
+    "author": "吴军",
+    "key": "全球科技通史|吴军",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "吴军",
+        "category": "历史",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "",
+        "duration": "",
+        "words": "27.3",
+        "line": 264
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b29",
+    "title": "中国国家治理的制度逻辑",
+    "author": "周雪光",
+    "key": "中国国家治理的制度逻辑|周雪光",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "周雪光",
+        "category": "政治",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "12.10～12.17",
+        "duration": "8:32",
+        "words": "29.8",
+        "line": 270
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b30",
+    "title": "人类简史",
+    "author": "尤瓦尔·赫拉利",
+    "key": "人类简史|尤瓦尔赫拉利",
+    "private": false,
+    "records": [
+      {
+        "year": "2020",
+        "author": "尤瓦尔·赫拉利",
+        "category": "社会",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 284
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b31",
+    "title": "传习录",
+    "author": "王守仁",
+    "key": "传习录|王守仁",
+    "private": false,
+    "records": [
+      {
+        "year": "2020",
+        "author": "王守仁",
+        "category": "哲学",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 287
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b32",
+    "title": "楞严经",
+    "author": "释迦摩尼",
+    "key": "楞严经|释迦摩尼",
+    "private": false,
+    "records": [
+      {
+        "year": "2019",
+        "author": "释迦摩尼",
+        "category": "哲学",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 306
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b33",
+    "title": "维摩诘经",
+    "author": "释迦摩尼",
+    "key": "维摩诘经|释迦摩尼",
+    "private": false,
+    "records": [
+      {
+        "year": "2019",
+        "author": "释迦摩尼",
+        "category": "哲学",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 308
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b34",
+    "title": "白雪少年",
+    "author": "林清玄",
+    "key": "白雪少年|林清玄",
+    "private": false,
+    "records": [
+      {
+        "year": "2018",
+        "author": "林清玄",
+        "category": "文学",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 322
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b35",
+    "title": "乌合之众",
+    "author": "古斯塔夫・勒庞",
+    "key": "乌合之众|古斯塔夫勒庞",
+    "private": false,
+    "records": [
+      {
+        "year": "2018",
+        "author": "古斯塔夫・勒庞",
+        "category": "心理学",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 326
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b36",
+    "title": "月亮与六便士",
+    "author": "威廉·薩默塞特·毛姆",
+    "key": "月亮与六便士|威廉薩默塞特毛姆",
+    "private": false,
+    "records": [
+      {
+        "year": "2018",
+        "author": "威廉·薩默塞特·毛姆",
+        "category": "文学",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 330
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b37",
+    "title": "预约死亡",
+    "author": "毕淑敏",
+    "key": "预约死亡|毕淑敏",
+    "private": false,
+    "records": [
+      {
+        "year": "2018",
+        "author": "毕淑敏",
+        "category": "文学",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 335
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b38",
+    "title": "沉默的大多数",
+    "author": "王小波",
+    "key": "沉默的大多数|王小波",
+    "private": false,
+    "records": [
+      {
+        "year": "2018",
+        "author": "王小波",
+        "category": "文学",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 341
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "b39",
+    "title": "一只特立独行的猪",
+    "author": "王小波",
+    "key": "一只特立独行的猪|王小波",
+    "private": false,
+    "records": [
+      {
+        "year": "2017",
+        "author": "王小波",
+        "category": "文学",
+        "rating": "★★★★★",
+        "stars": 5,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 369
+      }
+    ],
+    "existing_cover": true
+  },
+  {
+    "id": "r77dbe9dcec",
+    "title": "风和投资随笔",
+    "author": "胡猛",
+    "key": "风和投资随笔|胡猛",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "胡猛",
+        "category": "投资",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "1.4~1.7",
+        "duration": "2:23",
+        "words": "11.3",
+        "line": 22
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r40e74c2945",
+    "title": "与神对话1",
+    "author": "尼尔·唐纳德·沃尔什",
+    "key": "与神对话1|尼尔唐纳德沃尔什",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "尼尔·唐纳德·沃尔什",
+        "category": "灵",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "12.3",
+        "line": 26
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r8522c002d2",
+    "title": "闲暇与无聊",
+    "author": "国分功一郎",
+    "key": "闲暇与无聊|国分功一郎",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "国分功一郎",
+        "category": "哲学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "2.20～3.26",
+        "duration": "5:52",
+        "words": "14.8",
+        "line": 29
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r1a2f962417",
+    "title": "大国博弈六百年",
+    "author": "虚声",
+    "key": "大国博弈六百年|虚声",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "虚声",
+        "category": "历史",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "4.22～4.26",
+        "duration": "4:30",
+        "words": "14.9",
+        "line": 31
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r9c84c50ba9",
+    "title": "财政密码",
+    "author": "郭建龙",
+    "key": "财政密码|郭建龙",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "郭建龙",
+        "category": "历史",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "5.24~10.10",
+        "duration": "10:10",
+        "words": "25.2",
+        "line": 34
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rb6a2e4a270",
+    "title": "战斗细胞",
+    "author": "Philipp Dettmer",
+    "key": "战斗细胞|philippdettmer",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "Philipp Dettmer",
+        "category": "医学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "7.13～7.24",
+        "duration": "5:00",
+        "words": "15.4",
+        "line": 38
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r1e382ad9bd",
+    "title": "英国对法战略的历史和政治学考察（1914～1929）",
+    "author": "刘作奎",
+    "key": "英国对法战略的历史和政治学考察19141929|刘作奎",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "刘作奎",
+        "category": "政治",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "10.14～10.17",
+        "duration": "7:12",
+        "words": "20.0",
+        "line": 40
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rf6b9ea79d9",
+    "title": "百年孤独",
+    "author": "Márquez",
+    "key": "百年孤独|márquez",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "Márquez",
+        "category": "文学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "2024.12.15～2025.2.6",
+        "duration": "3:02",
+        "words": "22.8",
+        "line": 53
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "re45826b0cf",
+    "title": "穿越非洲两百年",
+    "author": "郭建龙",
+    "key": "穿越非洲两百年|郭建龙",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "郭建龙",
+        "category": "历史",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "2024.9.18～2025.3.23",
+        "duration": "7:39",
+        "words": "24.5",
+        "line": 54
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r581cd5f50b",
+    "title": "西方哲学史讲演录",
+    "author": "赵林",
+    "key": "西方哲学史讲演录|赵林",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "赵林",
+        "category": "哲学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "3.23～4.17",
+        "duration": "13:14",
+        "words": "35.3",
+        "line": 55
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "ra0a86ccff5",
+    "title": "失败者的春秋",
+    "author": "刘勃",
+    "key": "失败者的春秋|刘勃",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "刘勃",
+        "category": "历史",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "4.27～5.7",
+        "duration": "6:31",
+        "words": "18.8",
+        "line": 57
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "red56ac0694",
+    "title": "我可能错了",
+    "author": "比约恩",
+    "key": "我可能错了|比约恩",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "比约恩",
+        "category": "灵",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "6.5～6.13",
+        "duration": "4:33",
+        "words": "9.6",
+        "line": 59
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rb9b0ec7d98",
+    "title": "狂热份子",
+    "author": "埃里克•霍弗",
+    "key": "狂热份子|埃里克霍弗",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "埃里克•霍弗",
+        "category": "社会学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "7.7～7.9",
+        "duration": "5:12",
+        "words": "9.2",
+        "line": 65
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r3befe26fb5",
+    "title": "生存与体验",
+    "author": "潘绥铭",
+    "key": "生存与体验|潘绥铭",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "潘绥铭",
+        "category": "社会",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "8.5～8.6",
+        "duration": "3:40",
+        "words": "36.6",
+        "line": 67
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r490945f2db",
+    "title": "因为独特",
+    "author": "李翔",
+    "key": "因为独特|李翔",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "李翔",
+        "category": "传记",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "9.1～9.29",
+        "duration": "3:35",
+        "words": "14.2",
+        "line": 73
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r18251f58ff",
+    "title": "信念",
+    "author": "雷殿生",
+    "key": "信念|雷殿生",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "雷殿生",
+        "category": "传记",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "10.8～10.15",
+        "duration": "3:45",
+        "words": "16.6",
+        "line": 75
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rfdbf5388c7",
+    "title": "我在北京送快递",
+    "author": "胡安焉",
+    "key": "我在北京送快递|胡安焉",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "胡安焉",
+        "category": "传记",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "1.3～2.11",
+        "duration": "2:51",
+        "words": "12.8",
+        "line": 93
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rf2023d4ec7",
+    "title": "金钱心理学",
+    "author": "Morgan Housel",
+    "key": "金钱心理学|morganhousel",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "Morgan Housel",
+        "category": "投资",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "2.29",
+        "duration": "",
+        "words": "",
+        "line": 96
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r28c9eef3c7",
+    "title": "叫魂",
+    "author": "孔飞力",
+    "key": "叫魂|孔飞力",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "孔飞力",
+        "category": "历史",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "3.5～3.10",
+        "duration": "6:34",
+        "words": "19.6",
+        "line": 98
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r7e63ef9c65",
+    "title": "明朝那些事",
+    "author": "当年明月",
+    "key": "明朝那些事|当年明月",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "当年明月",
+        "category": "历史",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "4.21（读完）",
+        "duration": "26:50",
+        "words": "147.2",
+        "line": 100
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rbc18d9ad16",
+    "title": "超级鹿鼎公资料集",
+    "author": "",
+    "key": "超级鹿鼎公资料集|",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "",
+        "category": "投资",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 102
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r65f3ff8e59",
+    "title": "红拂夜奔",
+    "author": "王小波",
+    "key": "红拂夜奔|王小波",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "王小波",
+        "category": "文学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "6.11～7.8",
+        "duration": "0:28",
+        "words": "16.0",
+        "line": 103
+      },
+      {
+        "year": "2018",
+        "author": "王小波",
+        "category": "文学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "16.0",
+        "line": 329
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r412b683a4b",
+    "title": "蛤蟆先生去看心理医生",
+    "author": "Robert de Board",
+    "key": "蛤蟆先生去看心理医生|robertdeboard",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "Robert de Board",
+        "category": "心理学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "6.20～7.8",
+        "duration": "1:29",
+        "words": "7.5",
+        "line": 105
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rbe08dad3bd",
+    "title": "寻宝秘籍·境外矿产勘探",
+    "author": "刘益康",
+    "key": "寻宝秘籍境外矿产勘探|刘益康",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "刘益康",
+        "category": "矿业",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 108
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r81189a66cc",
+    "title": "西洋史：欧洲文明二十讲",
+    "author": "陈衡哲",
+    "key": "西洋史欧洲文明二十讲|陈衡哲",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "陈衡哲",
+        "category": "历史",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "7.23～8.11",
+        "duration": "7:43",
+        "words": "22.4",
+        "line": 116
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r3525a80270",
+    "title": "量化健身：原理解析",
+    "author": "陈柏龄",
+    "key": "量化健身原理解析|陈柏龄",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "陈柏龄",
+        "category": "健身",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "12.2～12.4",
+        "duration": "1:26",
+        "words": "12.1",
+        "line": 126
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rcee5b83de9",
+    "title": "量化健身：动作精讲",
+    "author": "陈柏龄",
+    "key": "量化健身动作精讲|陈柏龄",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "陈柏龄",
+        "category": "健身",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "12.7",
+        "duration": "0:48",
+        "words": "8.4",
+        "line": 127
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "re6b24a84f6",
+    "title": "股市进阶之道",
+    "author": "李杰",
+    "key": "股市进阶之道|李杰",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "李杰",
+        "category": "投资",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "28.8",
+        "line": 148
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r93ce03eee1",
+    "title": "公司价值分析",
+    "author": "李杰",
+    "key": "公司价值分析|李杰",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "李杰",
+        "category": "投资",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 155
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r88226e6f26",
+    "title": "史蒂夫·乔布斯传",
+    "author": "沃尔特·艾萨克森",
+    "key": "史蒂夫乔布斯传|沃尔特艾萨克森",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "沃尔特·艾萨克森",
+        "category": "传记",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "5.15～5.25",
+        "duration": "9:08",
+        "words": "45.5",
+        "line": 159
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "ra89401e6d5",
+    "title": "人生十年，不可辜负的20岁到30岁",
+    "author": "梅格·杰伊",
+    "key": "人生十年不可辜负的20岁到30岁|梅格杰伊",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "梅格·杰伊",
+        "category": "心理学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "5.26～6.29",
+        "duration": "3:36",
+        "words": "14.3",
+        "line": 161
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r8edd6768f7",
+    "title": "潜规则：中国历史中的真实游戏",
+    "author": "吴思",
+    "key": "潜规则中国历史中的真实游戏|吴思",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "吴思",
+        "category": "政治",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "7.27～7.31",
+        "duration": "9:55",
+        "words": "13.0",
+        "line": 165
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rafbb050d87",
+    "title": "中国证券市场批判",
+    "author": "袁剑",
+    "key": "中国证券市场批判|袁剑",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "袁剑",
+        "category": "投资",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "8.8～8.16",
+        "duration": "",
+        "words": "",
+        "line": 167
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r832ec92b36",
+    "title": "厚黑学",
+    "author": "李宗吾",
+    "key": "厚黑学|李宗吾",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "李宗吾",
+        "category": "哲学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "11.8～11.12",
+        "duration": "2:01",
+        "words": "20.1",
+        "line": 176
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r128aa98bba",
+    "title": "战后日本经济史",
+    "author": "野口悠纪雄",
+    "key": "战后日本经济史|野口悠纪雄",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "野口悠纪雄",
+        "category": "投资",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "11.18（读完）",
+        "duration": "3:27",
+        "words": "13.1",
+        "line": 178
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rf3ce576a4a",
+    "title": "药食心源",
+    "author": "林大栋、王人庆",
+    "key": "药食心源|林大栋王人庆",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "林大栋、王人庆",
+        "category": "中医",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "11.16～11.22",
+        "duration": "1:38",
+        "words": "12.2",
+        "line": 179
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r00e9ad9444",
+    "title": "国步艰难：中国社会主义路径的五次选择",
+    "author": "萧冬连",
+    "key": "国步艰难中国社会主义路径的五次选择|萧冬连",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "萧冬连",
+        "category": "政治",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "11.23～11.25",
+        "duration": "4:15",
+        "words": "19.7",
+        "line": 181
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r49c7c86fb6",
+    "title": "价值投资实战手册",
+    "author": "唐朝",
+    "key": "价值投资实战手册|唐朝",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "唐朝",
+        "category": "投资",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "2021.12.30～2022.1.12",
+        "duration": "8:13",
+        "words": "19.2",
+        "line": 196
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r5d893d9b73",
+    "title": "财报就像一本故事书",
+    "author": "刘顺仁",
+    "key": "财报就像一本故事书|刘顺仁",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "刘顺仁",
+        "category": "投资",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 205
+      },
+      {
+        "year": "2022",
+        "author": "刘顺仁",
+        "category": "投资",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 230
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r5de2b2c5b5",
+    "title": "自控力",
+    "author": "Kelly McGonigal",
+    "key": "自控力|凯利麦格尼格尔",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "Kelly McGonigal",
+        "category": "心理学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 206
+      },
+      {
+        "year": "2020",
+        "author": "凯利·麦格尼格尔",
+        "category": "心理学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 286
+      },
+      {
+        "year": "2018",
+        "author": "凯利·麦格尼格尔",
+        "category": "心理学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 339
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r2931a026d6",
+    "title": "一本书读懂财报",
+    "author": "肖星",
+    "key": "一本书读懂财报|肖星",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "肖星",
+        "category": "投资",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "3.22（开始）",
+        "duration": "4:46",
+        "words": "9.7",
+        "line": 209
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rd9fdd7ea1c",
+    "title": "商君书",
+    "author": "商鞅",
+    "key": "商君书|商鞅",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "商鞅",
+        "category": "政治",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "7.26～8.6",
+        "duration": "2:42",
+        "words": "8.0",
+        "line": 211
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r1aa72a2141",
+    "title": "聪明的投资者",
+    "author": "格雷厄姆",
+    "key": "聪明的投资者|格雷厄姆",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "格雷厄姆",
+        "category": "投资",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "2.7",
+        "duration": "3:17",
+        "words": "17.5",
+        "line": 214
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r86369cfe30",
+    "title": "计算广告·互联网商业变现的市场与技术",
+    "author": "刘鹏 王超",
+    "key": "计算广告互联网商业变现的市场与技术|刘鹏王超",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "刘鹏 王超",
+        "category": "行业分析",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "9.25～10.6",
+        "duration": "3:31",
+        "words": "29.0",
+        "line": 219
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r7f3104a8f0",
+    "title": "原则：应对变化中的世界秩序",
+    "author": "瑞·达利欧",
+    "key": "原则应对变化中的世界秩序|瑞达利欧",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "瑞·达利欧",
+        "category": "投资",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "5.22～10.22",
+        "duration": "7:37",
+        "words": "25.8",
+        "line": 222
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r650af94f38",
+    "title": "巴菲特之道",
+    "author": "罗伯特·哈格斯特朗",
+    "key": "巴菲特之道|罗伯特哈格斯特朗",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "罗伯特·哈格斯特朗",
+        "category": "投资",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "10.22～10.23",
+        "duration": "5:06",
+        "words": "16.8",
+        "line": 223
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r45977ff090",
+    "title": "撒哈拉的故事",
+    "author": "三毛",
+    "key": "撒哈拉的故事|三毛",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "三毛",
+        "category": "文学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 224
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r1fa7ed50f6",
+    "title": "证券分析",
+    "author": "格雷厄姆",
+    "key": "证券分析|格雷厄姆",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "格雷厄姆",
+        "category": "投资",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 227
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r0ab1099eb5",
+    "title": "聪明的投资者-点评版",
+    "author": "格雷厄姆",
+    "key": "聪明的投资者点评版|格雷厄姆",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "格雷厄姆",
+        "category": "投资",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 228
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r603c140844",
+    "title": "小狗钱钱",
+    "author": "博多·舍费尔",
+    "key": "小狗钱钱|博多舍费尔",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "博多·舍费尔",
+        "category": "投资",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 259
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "re0c629897b",
+    "title": "万物枯荣",
+    "author": "雷立刚",
+    "key": "万物枯荣|雷立刚",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "雷立刚",
+        "category": "投资",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "12.7～12.9",
+        "duration": "2:57",
+        "words": "16.1",
+        "line": 268
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r28a6217f93",
+    "title": "茶花女",
+    "author": "小仲马",
+    "key": "茶花女|小仲马",
+    "private": false,
+    "records": [
+      {
+        "year": "2020",
+        "author": "小仲马",
+        "category": "文学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 282
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rf1f8e19a99",
+    "title": "苏菲的世界",
+    "author": "乔斯坦·贾德",
+    "key": "苏菲的世界|乔斯坦贾德",
+    "private": false,
+    "records": [
+      {
+        "year": "2020",
+        "author": "乔斯坦·贾德",
+        "category": "哲学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 283
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r769c8d73d1",
+    "title": "给青年的十二封信",
+    "author": "朱光潜",
+    "key": "给青年的十二封信|朱光潜",
+    "private": false,
+    "records": [
+      {
+        "year": "2020",
+        "author": "朱光潜",
+        "category": "文学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 288
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r07bbe30ac2",
+    "title": "影响力",
+    "author": "罗伯特·西奥迪尼",
+    "key": "影响力|罗伯特西奥迪尼",
+    "private": false,
+    "records": [
+      {
+        "year": "2019",
+        "author": "罗伯特·西奥迪尼",
+        "category": "心理学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 301
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rb875c1f6b0",
+    "title": "心经",
+    "author": "释迦摩尼",
+    "key": "心经|释迦摩尼",
+    "private": false,
+    "records": [
+      {
+        "year": "2019",
+        "author": "释迦摩尼",
+        "category": "哲学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 303
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r0eabe156f5",
+    "title": "六祖坛经",
+    "author": "惠能",
+    "key": "六祖坛经|惠能",
+    "private": false,
+    "records": [
+      {
+        "year": "2019",
+        "author": "惠能",
+        "category": "哲学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 304
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r842dbdbf83",
+    "title": "金刚经",
+    "author": "释迦摩尼",
+    "key": "金刚经|释迦摩尼",
+    "private": false,
+    "records": [
+      {
+        "year": "2019",
+        "author": "释迦摩尼",
+        "category": "哲学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 305
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rd875307e09",
+    "title": "法华经",
+    "author": "释迦摩尼",
+    "key": "法华经|释迦摩尼",
+    "private": false,
+    "records": [
+      {
+        "year": "2019",
+        "author": "释迦摩尼",
+        "category": "哲学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 307
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r2dee569c2d",
+    "title": "毛泽东传",
+    "author": "罗斯·特里尔",
+    "key": "毛泽东传|罗斯特里尔",
+    "private": false,
+    "records": [
+      {
+        "year": "2018",
+        "author": "罗斯·特里尔",
+        "category": "传记",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 340
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r4323e57f31",
+    "title": "巫师简史",
+    "author": "于怀岸",
+    "key": "巫师简史|于怀岸",
+    "private": false,
+    "records": [
+      {
+        "year": "2017",
+        "author": "于怀岸",
+        "category": "文学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 353
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r6bac869a94",
+    "title": "白鹿原",
+    "author": "陈忠实",
+    "key": "白鹿原|陈忠实",
+    "private": false,
+    "records": [
+      {
+        "year": "2017",
+        "author": "陈忠实",
+        "category": "文学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 356
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r6643b163af",
+    "title": "人生",
+    "author": "路遥",
+    "key": "人生|路遥",
+    "private": false,
+    "records": [
+      {
+        "year": "2017",
+        "author": "路遥",
+        "category": "文学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 357
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r302f99b95d",
+    "title": "苏东坡传",
+    "author": "林语堂",
+    "key": "苏东坡传|林语堂",
+    "private": false,
+    "records": [
+      {
+        "year": "2017",
+        "author": "林语堂",
+        "category": "传记",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 359
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r297b14d779",
+    "title": "文化苦旅",
+    "author": "余秋雨",
+    "key": "文化苦旅|余秋雨",
+    "private": false,
+    "records": [
+      {
+        "year": "2017",
+        "author": "余秋雨",
+        "category": "文学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 360
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r79d5f5b031",
+    "title": "何谓文化",
+    "author": "余秋雨",
+    "key": "何谓文化|余秋雨",
+    "private": false,
+    "records": [
+      {
+        "year": "2017",
+        "author": "余秋雨",
+        "category": "文学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 363
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rd616a639d4",
+    "title": "禅与诗",
+    "author": "李壮鹰",
+    "key": "禅与诗|李壮鹰",
+    "private": false,
+    "records": [
+      {
+        "year": "2017",
+        "author": "李壮鹰",
+        "category": "文学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 364
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rc5f3484208",
+    "title": "王阳明知行合一",
+    "author": "度阴山",
+    "key": "王阳明知行合一|度阴山",
+    "private": false,
+    "records": [
+      {
+        "year": "2017",
+        "author": "度阴山",
+        "category": "传记",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 366
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rdf425d0b76",
+    "title": "风声鹤唳",
+    "author": "林语堂",
+    "key": "风声鹤唳|林语堂",
+    "private": false,
+    "records": [
+      {
+        "year": "2017",
+        "author": "林语堂",
+        "category": "文学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 367
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rdd84572e4d",
+    "title": "吸引力法则",
+    "author": "杰克•坎菲尔德 D. D. 沃特金",
+    "key": "吸引力法则|杰克坎菲尔德dd沃特金",
+    "private": false,
+    "records": [
+      {
+        "year": "2017",
+        "author": "杰克•坎菲尔德 D. D. 沃特金",
+        "category": "心理学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 371
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r31d80f8035",
+    "title": "人性",
+    "author": "戴尔·卡耐基",
+    "key": "人性|戴尔卡耐基",
+    "private": false,
+    "records": [
+      {
+        "year": "2017",
+        "author": "戴尔·卡耐基",
+        "category": "心理学",
+        "rating": "★★★★",
+        "stars": 4,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 372
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r1ee2f71e4f",
+    "title": "制药巨擘的成功密码",
+    "author": "Fiona Yu",
+    "key": "制药巨擘的成功密码|fionayu",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "Fiona Yu",
+        "category": "医学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "1.0～1.9",
+        "duration": "6:19",
+        "words": "29.7",
+        "line": 21
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "re40c1fddf8",
+    "title": "拉丁美洲被切开的血管",
+    "author": "爱德华多·加莱亚诺",
+    "key": "拉丁美洲被切开的血管|爱德华多加莱亚诺",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "爱德华多·加莱亚诺",
+        "category": "历史",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "1.7~1.9",
+        "duration": "5:32",
+        "words": "25.2",
+        "line": 23
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r42567f275b",
+    "title": "旧制度与大革命",
+    "author": "托克维尔",
+    "key": "旧制度与大革命|托克维尔",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "托克维尔",
+        "category": "政治",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "1.9~1.12",
+        "duration": "4:49",
+        "words": "17.0",
+        "line": 24
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "re9037bf8a0",
+    "title": "茅台大博弈",
+    "author": "董宝珍",
+    "key": "茅台大博弈|董宝珍",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "董宝珍",
+        "category": "投资",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "2.4~2.13",
+        "duration": "3:25",
+        "words": "20.0",
+        "line": 28
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rea82991820",
+    "title": "被讨厌的勇气",
+    "author": "岸见一郎/古贺史健",
+    "key": "被讨厌的勇气|岸见一郎古贺史健",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "岸见一郎/古贺史健",
+        "category": "心理学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "3.28～4.12",
+        "duration": "4:48",
+        "words": "10.4",
+        "line": 30
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rd86e174c6f",
+    "title": "当大脑陷入孤独",
+    "author": "约翰·卡乔波",
+    "key": "当大脑陷入孤独|约翰卡乔波",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "约翰·卡乔波",
+        "category": "心理学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "4.30～5.3",
+        "duration": "1:23",
+        "words": "21.5",
+        "line": 32
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r39aa9965ee",
+    "title": "血色财富",
+    "author": "Nathan Vardi",
+    "key": "血色财富|nathanvardi",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "Nathan Vardi",
+        "category": "传记",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "6.16~6.19",
+        "duration": "4:10",
+        "words": "14.8",
+        "line": 35
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "ra68bc9446e",
+    "title": "深呼吸：菠萝解密肺癌",
+    "author": "菠萝",
+    "key": "深呼吸菠萝解密肺癌|菠萝",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "菠萝",
+        "category": "医学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "6.21",
+        "duration": "1:00",
+        "words": "7.5",
+        "line": 36
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "re49070c68f",
+    "title": "癌症真相",
+    "author": "菠萝",
+    "key": "癌症真相|菠萝",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "菠萝",
+        "category": "医学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "6.21～6.24",
+        "duration": "3:00",
+        "words": "13.4",
+        "line": 37
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r0177f46dfd",
+    "title": "唯识",
+    "author": "杨定一",
+    "key": "唯识|杨定一",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "杨定一",
+        "category": "灵",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "10.11～10.14",
+        "duration": "4:15",
+        "words": "12.3",
+        "line": 39
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r373a281276",
+    "title": "一个女人一生中的二十四小时",
+    "author": "茨威格",
+    "key": "一个女人一生中的二十四小时|茨威格",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "茨威格",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "10.26～10.27",
+        "duration": "1:15",
+        "words": "4.1",
+        "line": 41
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r4d0143d1e0",
+    "title": "无人生还",
+    "author": "阿加莎",
+    "key": "无人生还|阿加莎",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "阿加莎",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "10.28",
+        "duration": "1:49",
+        "words": "10.1",
+        "line": 42
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rcc5e8c6ff9",
+    "title": "摄影范谈集",
+    "author": "范朝亮",
+    "key": "摄影范谈集|范朝亮",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "范朝亮",
+        "category": "其他",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "5.16～5.18",
+        "duration": "1:14",
+        "words": "10.1",
+        "line": 58
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r6bebdd2d8d",
+    "title": "素食者",
+    "author": "韩江",
+    "key": "素食者|韩江",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "韩江",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "6.26～7.1",
+        "duration": "4:01",
+        "words": "7.6",
+        "line": 63
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rdfbdeda126",
+    "title": "画家之眼",
+    "author": "安德鲁·路米斯",
+    "key": "画家之眼|安德鲁路米斯",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "安德鲁·路米斯",
+        "category": "艺术",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "7.3～7.7",
+        "duration": "1:47",
+        "words": "8.9",
+        "line": 64
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rada6c56699",
+    "title": "紅色輪盤",
+    "author": "沈栋",
+    "key": "紅色輪盤|沈栋",
+    "private": true,
+    "records": [
+      {
+        "year": "2025",
+        "author": "沈栋",
+        "category": "其他",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "8.4～8.8",
+        "duration": "3:35",
+        "words": "30.3",
+        "line": 68
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rb84b096a42",
+    "title": "1立方厘米银河系的我",
+    "author": "大卫·伊格曼",
+    "key": "1立方厘米银河系的我|大卫伊格曼",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "大卫·伊格曼",
+        "category": "科学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "10.25～10.27",
+        "duration": "3:21",
+        "words": "14.3",
+        "line": 76
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r77da7e2586",
+    "title": "The Anatomy of the Swipe Making Money Move",
+    "author": "Ahmed Siddiqui",
+    "key": "theanatomyoftheswipemakingmoneymove|ahmedsiddiqui",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "Ahmed Siddiqui",
+        "category": "支付",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "12.1～12.19",
+        "duration": "1:57",
+        "words": "19.4",
+        "line": 77
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r59117d0203",
+    "title": "简单的不简单",
+    "author": "王笑",
+    "key": "简单的不简单|王笑",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "王笑",
+        "category": "传记",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "2023.11.20～2024.1.5",
+        "duration": "2:19",
+        "words": "26.0",
+        "line": 92
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r0e54f897d9",
+    "title": "棉花帝国",
+    "author": "Sven Beckert",
+    "key": "棉花帝国|svenbeckert",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "Sven Beckert",
+        "category": "经济",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "2.10～2.19",
+        "duration": "6:27",
+        "words": "32.9",
+        "line": 94
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rcac5120cd5",
+    "title": "探路密钥·矿产勘探随笔",
+    "author": "刘益康",
+    "key": "探路密钥矿产勘探随笔|刘益康",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "刘益康",
+        "category": "矿业",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 109
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r4a8d806be1",
+    "title": "国际矿业风云",
+    "author": "薄少川",
+    "key": "国际矿业风云|薄少川",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "薄少川",
+        "category": "矿业",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "7.8",
+        "duration": "",
+        "words": "",
+        "line": 110
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "readb5bbe8c",
+    "title": "资源投资",
+    "author": "Adrian Day",
+    "key": "资源投资|adrianday",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "Adrian Day",
+        "category": "矿业",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "7.8",
+        "duration": "",
+        "words": "",
+        "line": 111
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "ra4b300f6ed",
+    "title": "通往奴役之路",
+    "author": "哈耶克",
+    "key": "通往奴役之路|哈耶克",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "哈耶克",
+        "category": "经济",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "9.5～9.19",
+        "duration": "4:11",
+        "words": "16.7",
+        "line": 113
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r34810897df",
+    "title": "期权波动率与定价：高级交易策略与技巧",
+    "author": "Sheldon Natenberg",
+    "key": "期权波动率与定价高级交易策略与技巧|sheldonnatenberg",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "Sheldon Natenberg",
+        "category": "投资",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "8.27～8.30",
+        "duration": "1:50",
+        "words": "30.0",
+        "line": 118
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r5833ffa974",
+    "title": "黑金世界：破解贩毒集团的运营术",
+    "author": "Tom Wainwright",
+    "key": "黑金世界破解贩毒集团的运营术|tomwainwright",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "Tom Wainwright",
+        "category": "经济",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "4.15～10.19",
+        "duration": "2:43",
+        "words": "18.3",
+        "line": 122
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r11fe2e49e4",
+    "title": "股票大作手回忆录",
+    "author": "Edwin Lefèvre",
+    "key": "股票大作手回忆录|edwinlefèvre",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "Edwin Lefèvre",
+        "category": "投资",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "10.19～10.23",
+        "duration": "3:42",
+        "words": "18.9",
+        "line": 123
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rd5d6109727",
+    "title": "思考的框架",
+    "author": "Shane Parrish",
+    "key": "思考的框架|shaneparrish",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "Shane Parrish",
+        "category": "心理学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "8.16～10.26",
+        "duration": "3:11",
+        "words": "7.1",
+        "line": 124
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r36d2895799",
+    "title": "亲密关系",
+    "author": "Rowland S. Miller",
+    "key": "亲密关系|rowlandsmiller",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "Rowland S. Miller",
+        "category": "心理学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "11.26～12.19",
+        "duration": "2:29",
+        "words": "35.6",
+        "line": 128
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r4075822bd3",
+    "title": "文明、现代化、价值投资与中国",
+    "author": "李录",
+    "key": "文明现代化价值投资与中国|李录",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "李录",
+        "category": "投资",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "25.3",
+        "line": 151
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r38e58981eb",
+    "title": "漫步华尔街",
+    "author": "Burton G. Malkiel",
+    "key": "漫步华尔街|burtongmalkiel",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "Burton G. Malkiel",
+        "category": "投资",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "3.22",
+        "duration": "3:08",
+        "words": "24.6",
+        "line": 154
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rfa9c26c511",
+    "title": "李光耀观天下",
+    "author": "李光耀",
+    "key": "李光耀观天下|李光耀",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "李光耀",
+        "category": "社会",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "4.5～4.19",
+        "duration": "7:42",
+        "words": "15.0",
+        "line": 156
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r478e382e21",
+    "title": "许倬云说美国",
+    "author": "许倬云",
+    "key": "许倬云说美国|许倬云",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "许倬云",
+        "category": "政治",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "7.3～7.8",
+        "duration": "6:37",
+        "words": "18.1",
+        "line": 163
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r0bac38cda4",
+    "title": "以利为利",
+    "author": "周飞舟",
+    "key": "以利为利|周飞舟",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "周飞舟",
+        "category": "政治",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "9.20～10.6",
+        "duration": "14:16",
+        "words": "18.5",
+        "line": 169
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "ra364543857",
+    "title": "养猪新技术与实例",
+    "author": "苏成文",
+    "key": "养猪新技术与实例|苏成文",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "苏成文",
+        "category": "行业分析",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "5.31～11.4",
+        "duration": "3:13",
+        "words": "16.7",
+        "line": 172
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r5fd5f6e674",
+    "title": "万历十五年",
+    "author": "黄仁宇",
+    "key": "万历十五年|黄仁宇",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "黄仁宇",
+        "category": "历史",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "11.2～11.5",
+        "duration": "4:09",
+        "words": "17.7",
+        "line": 174
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rca59e76251",
+    "title": "Neo4j权威指南",
+    "author": "张帜",
+    "key": "neo4j权威指南|张帜",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "张帜",
+        "category": "计算机",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "9.20～11.6",
+        "duration": "1:02",
+        "words": "37.2",
+        "line": 175
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r2f469461bf",
+    "title": "我的精神家园",
+    "author": "王小波",
+    "key": "我的精神家园|王小波",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "王小波",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "11.7～11.27",
+        "duration": "2:26",
+        "words": "10.0",
+        "line": 177
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rbdddc2cf4f",
+    "title": "文明的冲突与世界秩序的重建",
+    "author": "萨缪尔·亨廷顿",
+    "key": "文明的冲突与世界秩序的重建|萨缪尔亨廷顿",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "萨缪尔·亨廷顿",
+        "category": "政治",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "4.14～11.23",
+        "duration": "5:38",
+        "words": "27.0",
+        "line": 180
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r8fcc9a946d",
+    "title": "手把手教你读财报",
+    "author": "唐朝",
+    "key": "手把手教你读财报|唐朝",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "唐朝",
+        "category": "投资",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "2021.12.24～2022.1.7",
+        "duration": "30:18",
+        "words": "13.2",
+        "line": 195
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "ra40c915d57",
+    "title": "洞见",
+    "author": "Robert Wright",
+    "key": "洞见|robertwright",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "Robert Wright",
+        "category": "哲学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "2021.12.6～2022.1.9",
+        "duration": "2:36",
+        "words": "16.8",
+        "line": 198
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rc44f17c7f1",
+    "title": "刀锋",
+    "author": "William Somerset Maugham",
+    "key": "刀锋|williamsomersetmaugham",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "William Somerset Maugham",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "1.25～6.4",
+        "duration": "7:03",
+        "words": "19.4",
+        "line": 207
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rca33420580",
+    "title": "彼得林奇的成功投资",
+    "author": "彼得·林奇",
+    "key": "彼得林奇的成功投资|彼得林奇",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "彼得·林奇",
+        "category": "投资",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "7.31～8.5",
+        "duration": "12:30",
+        "words": "26.5",
+        "line": 210
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r8d68268cfa",
+    "title": "巴菲特致股东的信",
+    "author": "",
+    "key": "巴菲特致股东的信|",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "",
+        "category": "投资",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "8.16～8.19",
+        "duration": "4:21",
+        "words": "23.7",
+        "line": 213
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r1bee3900cc",
+    "title": "战胜华尔街",
+    "author": "彼得林奇",
+    "key": "战胜华尔街|彼得林奇",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "彼得林奇",
+        "category": "投资",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 216
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rc96aa3004d",
+    "title": "奥格威谈广告",
+    "author": "大卫·奥格威",
+    "key": "奥格威谈广告|大卫奥格威",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "大卫·奥格威",
+        "category": "行业分析",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "9.18",
+        "duration": "1:14",
+        "words": "12.4",
+        "line": 217
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r23fcc7dca7",
+    "title": "中国广告四十年",
+    "author": "刘佳佳 王昕",
+    "key": "中国广告四十年|刘佳佳王昕",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "刘佳佳 王昕",
+        "category": "行业分析",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 218
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rbe71f34ae0",
+    "title": "股民的眼泪",
+    "author": "张化桥",
+    "key": "股民的眼泪|张化桥",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "张化桥",
+        "category": "投资",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "10.7",
+        "duration": "2:25",
+        "words": "11.6",
+        "line": 220
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r65bab44deb",
+    "title": "政治人生",
+    "author": "王沪宁",
+    "key": "政治人生|王沪宁",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "王沪宁",
+        "category": "政治",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "10.29～10.31",
+        "duration": "3:15",
+        "words": "",
+        "line": 225
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r1d03f15922",
+    "title": "华尔街教父格雷厄姆传",
+    "author": "格雷厄姆",
+    "key": "华尔街教父格雷厄姆传|格雷厄姆",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "格雷厄姆",
+        "category": "投资",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 231
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r3ed7d21707",
+    "title": "人生的智慧",
+    "author": "叔本华",
+    "key": "人生的智慧|叔本华",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "叔本华",
+        "category": "哲学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 248
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rd7e8941ab3",
+    "title": "你当像鸟飞往你的山",
+    "author": "塔拉·韦斯特夫",
+    "key": "你当像鸟飞往你的山|塔拉韦斯特夫",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "塔拉·韦斯特夫",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 255
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rff4c1db896",
+    "title": "1984",
+    "author": "乔治·奥威尔",
+    "key": "1984|乔治奥威尔",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "乔治·奥威尔",
+        "category": "社会",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 257
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "re2e9ce307b",
+    "title": "美丽新世界",
+    "author": "阿道司·赫胥黎",
+    "key": "美丽新世界|阿道司赫胥黎",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "阿道司·赫胥黎",
+        "category": "社会",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 258
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r4c20390ee4",
+    "title": "嫌疑人X的献身",
+    "author": "东野圭吾",
+    "key": "嫌疑人x的献身|东野圭吾",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "东野圭吾",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 261
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r9bbeeb6ebb",
+    "title": "怪诞行为学·卷一",
+    "author": "丹·艾瑞里",
+    "key": "怪诞行为学卷一|丹艾瑞里",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "丹·艾瑞里",
+        "category": "心理学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 262
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rc8dd753e56",
+    "title": "尼罗河上的惨案",
+    "author": "阿加莎·克里斯蒂",
+    "key": "尼罗河上的惨案|阿加莎克里斯蒂",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "阿加莎·克里斯蒂",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 263
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r266768233a",
+    "title": "气候经济与人类未来",
+    "author": "比尔盖茨",
+    "key": "气候经济与人类未来|比尔盖茨",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "比尔盖茨",
+        "category": "社会",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 265
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r1165ca8b40",
+    "title": "杀死一只知更鸟",
+    "author": "哈珀•李",
+    "key": "杀死一只知更鸟|哈珀李",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "哈珀•李",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "12.4～12.5",
+        "duration": "3:31",
+        "words": "",
+        "line": 266
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r1bcdd6b6d4",
+    "title": "原则",
+    "author": "瑞·达利欧",
+    "key": "原则|瑞达利欧",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "瑞·达利欧",
+        "category": "投资",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "12.6～12.16",
+        "duration": "7:53",
+        "words": "27.6",
+        "line": 267
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r644e7ec835",
+    "title": "赡养人类",
+    "author": "刘慈欣",
+    "key": "赡养人类|刘慈欣",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "刘慈欣",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "12.12",
+        "duration": "0:28",
+        "words": "",
+        "line": 269
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "ra7d3df112f",
+    "title": "局外人",
+    "author": "加缪",
+    "key": "局外人|加缪",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "加缪",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "12.18～12.23",
+        "duration": "2:00",
+        "words": "",
+        "line": 271
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r1ae6500943",
+    "title": "欲罢不能 : 刷屏时代如何摆脱行为上瘾",
+    "author": "亚当·奥尔特",
+    "key": "欲罢不能刷屏时代如何摆脱行为上瘾|亚当奥尔特",
+    "private": false,
+    "records": [
+      {
+        "year": "2020",
+        "author": "亚当·奥尔特",
+        "category": "心理学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 285
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r33117af79c",
+    "title": "秘密",
+    "author": "东野圭吾",
+    "key": "秘密|东野圭吾",
+    "private": false,
+    "records": [
+      {
+        "year": "2019",
+        "author": "东野圭吾",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 300
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r2592e625d4",
+    "title": "白夜行",
+    "author": "东野圭吾",
+    "key": "白夜行|东野圭吾",
+    "private": false,
+    "records": [
+      {
+        "year": "2019",
+        "author": "东野圭吾",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 302
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rba5cf48a21",
+    "title": "诗词格律",
+    "author": "王力",
+    "key": "诗词格律|王力",
+    "private": false,
+    "records": [
+      {
+        "year": "2018",
+        "author": "王力",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 321
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r26e859dfca",
+    "title": "寻找无双",
+    "author": "王小波",
+    "key": "寻找无双|王小波",
+    "private": false,
+    "records": [
+      {
+        "year": "2018",
+        "author": "王小波",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 327
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r3892e2a1cd",
+    "title": "人间失格",
+    "author": "太宰治",
+    "key": "人间失格|太宰治",
+    "private": false,
+    "records": [
+      {
+        "year": "2018",
+        "author": "太宰治",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 328
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rcacf864d23",
+    "title": "狼图腾",
+    "author": "姜戎於",
+    "key": "狼图腾|姜戎於",
+    "private": false,
+    "records": [
+      {
+        "year": "2018",
+        "author": "姜戎於",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 333
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r335c196858",
+    "title": "情人",
+    "author": "渡边淳一",
+    "key": "情人|渡边淳一",
+    "private": false,
+    "records": [
+      {
+        "year": "2018",
+        "author": "渡边淳一",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 337
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rc46a657b2a",
+    "title": "我不",
+    "author": "大冰",
+    "key": "我不|大冰",
+    "private": false,
+    "records": [
+      {
+        "year": "2018",
+        "author": "大冰",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 338
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r4f91ad306b",
+    "title": "中国井文化",
+    "author": "吴裕成",
+    "key": "中国井文化|吴裕成",
+    "private": false,
+    "records": [
+      {
+        "year": "2017",
+        "author": "吴裕成",
+        "category": "杂文",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 354
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r1e796f5344",
+    "title": "封神演义",
+    "author": "许仲琳，陸西星",
+    "key": "封神演义|许仲琳陸西星",
+    "private": false,
+    "records": [
+      {
+        "year": "2017",
+        "author": "许仲琳，陸西星",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 358
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r46b6ace411",
+    "title": "再生缘",
+    "author": "陈端生",
+    "key": "再生缘|陈端生",
+    "private": false,
+    "records": [
+      {
+        "year": "2017",
+        "author": "陈端生",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 361
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r23ff36de2b",
+    "title": "星际争霸",
+    "author": "刘慈欣",
+    "key": "星际争霸|刘慈欣",
+    "private": false,
+    "records": [
+      {
+        "year": "2017",
+        "author": "刘慈欣",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 362
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r59ff58c2ef",
+    "title": "七剑下辽东",
+    "author": "郑证因",
+    "key": "七剑下辽东|郑证因",
+    "private": false,
+    "records": [
+      {
+        "year": "2017",
+        "author": "郑证因",
+        "category": "文学",
+        "rating": "★★★",
+        "stars": 3,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 365
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r11919890b1",
+    "title": "人类的没落",
+    "author": "王东岳",
+    "key": "人类的没落|王东岳",
+    "private": false,
+    "records": [
+      {
+        "year": "2025",
+        "author": "王东岳",
+        "category": "哲学",
+        "rating": "★★",
+        "stars": 2,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 69
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r4f62ab1b5b",
+    "title": "以色列游说集团与美国对外政策",
+    "author": "John J. Mearsheimer",
+    "key": "以色列游说集团与美国对外政策|johnjmearsheimer",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "John J. Mearsheimer",
+        "category": "政治",
+        "rating": "★★",
+        "stars": 2,
+        "date": "2.19～2.28",
+        "duration": "1:32",
+        "words": "34.5",
+        "line": 95
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r66f73aa0b5",
+    "title": "矿业投资指南：深度剖析黄金和矿业股",
+    "author": "Michael Coulson",
+    "key": "矿业投资指南深度剖析黄金和矿业股|michaelcoulson",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "Michael Coulson",
+        "category": "矿业",
+        "rating": "★★",
+        "stars": 2,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 106
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r05a3a171a1",
+    "title": "紫金全球矿业梦",
+    "author": "傅长盛",
+    "key": "紫金全球矿业梦|傅长盛",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "傅长盛",
+        "category": "矿业",
+        "rating": "★★",
+        "stars": 2,
+        "date": "4.24～7.9",
+        "duration": "2:44",
+        "words": "25.4",
+        "line": 107
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r4d3d063b38",
+    "title": "你一定爱读的极简欧洲史",
+    "author": "John Hirst",
+    "key": "你一定爱读的极简欧洲史|johnhirst",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "John Hirst",
+        "category": "历史",
+        "rating": "★★",
+        "stars": 2,
+        "date": "7.25～7.31",
+        "duration": "3:12",
+        "words": "8.6",
+        "line": 115
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r98e72d9bae",
+    "title": "富兰克林传记",
+    "author": "本杰明·富兰克林",
+    "key": "富兰克林传记|本杰明富兰克林",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "本杰明·富兰克林",
+        "category": "传记",
+        "rating": "★★",
+        "stars": 2,
+        "date": "5.2～6.26",
+        "duration": "8:50",
+        "words": "14.2",
+        "line": 160
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rf2247edcff",
+    "title": "大败局",
+    "author": "吴晓波",
+    "key": "大败局|吴晓波",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "吴晓波",
+        "category": "投资",
+        "rating": "★★",
+        "stars": 2,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 166
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "re699b3f060",
+    "title": "置身事内：中国政府与经济发展",
+    "author": "兰小欢",
+    "key": "置身事内中国政府与经济发展|兰小欢",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "兰小欢",
+        "category": "政治",
+        "rating": "★★",
+        "stars": 2,
+        "date": "9.8～9.21",
+        "duration": "4:57",
+        "words": "20.4",
+        "line": 168
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rdf63adf74c",
+    "title": "抢占心智",
+    "author": "江南春",
+    "key": "抢占心智|江南春",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "江南春",
+        "category": "行业分析",
+        "rating": "★★",
+        "stars": 2,
+        "date": "1.12",
+        "duration": "1:18",
+        "words": "10.1",
+        "line": 199
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r170ff6ee1c",
+    "title": "投资的真相",
+    "author": "傅海棠",
+    "key": "投资的真相|傅海棠",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "傅海棠",
+        "category": "投资",
+        "rating": "★★",
+        "stars": 2,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 203
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rac05e068fd",
+    "title": "以太",
+    "author": "张冉",
+    "key": "以太|张冉",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "张冉",
+        "category": "文学",
+        "rating": "★★",
+        "stars": 2,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 208
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rb21a8e6b87",
+    "title": "红色资本",
+    "author": "卡尔. 沃尔特",
+    "key": "红色资本|卡尔沃尔特",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "卡尔. 沃尔特",
+        "category": "政治",
+        "rating": "★★",
+        "stars": 2,
+        "date": "8.7～8.8",
+        "duration": "4:28",
+        "words": "",
+        "line": 212
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rd4b24eb4b8",
+    "title": "林园炒股秘籍",
+    "author": "王洪",
+    "key": "林园炒股秘籍|王洪",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "王洪",
+        "category": "投资",
+        "rating": "★★",
+        "stars": 2,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 215
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r6fdae9b414",
+    "title": "周期",
+    "author": "霍华德·马克斯",
+    "key": "周期|霍华德马克斯",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "霍华德·马克斯",
+        "category": "投资",
+        "rating": "★★",
+        "stars": 2,
+        "date": "10.15～10.16",
+        "duration": "2:29",
+        "words": "21.2",
+        "line": 221
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r3d9b012d94",
+    "title": "彼得林奇教你理财",
+    "author": "彼得林奇",
+    "key": "彼得林奇教你理财|彼得林奇",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "彼得林奇",
+        "category": "投资",
+        "rating": "★★",
+        "stars": 2,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 229
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r2ffa68e6b5",
+    "title": "日本蜡烛图技术",
+    "author": "史蒂夫·尼森",
+    "key": "日本蜡烛图技术|史蒂夫尼森",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "史蒂夫·尼森",
+        "category": "投资",
+        "rating": "★★",
+        "stars": 2,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 254
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r99e50d547b",
+    "title": "今日简史",
+    "author": "尤瓦尔·赫拉利",
+    "key": "今日简史|尤瓦尔赫拉利",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "尤瓦尔·赫拉利",
+        "category": "社会",
+        "rating": "★★",
+        "stars": 2,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 256
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r0033a67ad7",
+    "title": "偷影子的人",
+    "author": "马克·李维",
+    "key": "偷影子的人|马克李维",
+    "private": false,
+    "records": [
+      {
+        "year": "2018",
+        "author": "马克·李维",
+        "category": "文学",
+        "rating": "★★",
+        "stars": 2,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 320
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "ref5dee8e2b",
+    "title": "追风筝的人",
+    "author": "卡勒德·胡赛尼",
+    "key": "追风筝的人|卡勒德胡赛尼",
+    "private": false,
+    "records": [
+      {
+        "year": "2018",
+        "author": "卡勒德·胡赛尼",
+        "category": "文学",
+        "rating": "★★",
+        "stars": 2,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 323
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "re4107f017d",
+    "title": "梦的解析",
+    "author": "弗洛伊德",
+    "key": "梦的解析|弗洛伊德",
+    "private": false,
+    "records": [
+      {
+        "year": "2018",
+        "author": "弗洛伊德",
+        "category": "心理学",
+        "rating": "★★",
+        "stars": 2,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 324
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rc6bf8f2adf",
+    "title": "且听风吟",
+    "author": "村上春树",
+    "key": "且听风吟|村上春树",
+    "private": false,
+    "records": [
+      {
+        "year": "2018",
+        "author": "村上春树",
+        "category": "文学",
+        "rating": "★★",
+        "stars": 2,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 331
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r7491ac9494",
+    "title": "瓦尔登湖",
+    "author": "梭罗",
+    "key": "瓦尔登湖|梭罗",
+    "private": false,
+    "records": [
+      {
+        "year": "2018",
+        "author": "梭罗",
+        "category": "文学",
+        "rating": "★★",
+        "stars": 2,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 336
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r939c8cd34f",
+    "title": "古今武侠故事",
+    "author": "严振新、林瑞锋",
+    "key": "古今武侠故事|严振新林瑞锋",
+    "private": false,
+    "records": [
+      {
+        "year": "2017",
+        "author": "严振新、林瑞锋",
+        "category": "文学",
+        "rating": "★★",
+        "stars": 2,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 355
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r08a1f82cdf",
+    "title": "周国平小语",
+    "author": "周国平",
+    "key": "周国平小语|周国平",
+    "private": false,
+    "records": [
+      {
+        "year": "2017",
+        "author": "周国平",
+        "category": "文学",
+        "rating": "★★",
+        "stars": 2,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 368
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "ra5593fe139",
+    "title": "三个火枪手",
+    "author": "大仲马",
+    "key": "三个火枪手|大仲马",
+    "private": false,
+    "records": [
+      {
+        "year": "2017",
+        "author": "大仲马",
+        "category": "文学",
+        "rating": "★★",
+        "stars": 2,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 370
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r0b5d54709e",
+    "title": "维特根斯坦传",
+    "author": "王宇光译",
+    "key": "维特根斯坦传|王宇光译",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "王宇光译",
+        "category": "传记",
+        "rating": "★",
+        "stars": 1,
+        "date": "2025.12.1～2026.1.27",
+        "duration": "9:16",
+        "words": "42.9",
+        "line": 20
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r9dc037cecc",
+    "title": "与神对话2",
+    "author": "尼尔·唐纳德·沃尔什",
+    "key": "与神对话2|尼尔唐纳德沃尔什",
+    "private": false,
+    "records": [
+      {
+        "year": "2026",
+        "author": "尼尔·唐纳德·沃尔什",
+        "category": "灵",
+        "rating": "★",
+        "stars": 1,
+        "date": "",
+        "duration": "",
+        "words": "13.4",
+        "line": 27
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r0b25d4b042",
+    "title": "高级男人手册",
+    "author": "大卫·戴达",
+    "key": "高级男人手册|大卫戴达",
+    "private": true,
+    "records": [
+      {
+        "year": "2025",
+        "author": "大卫·戴达",
+        "category": "其他",
+        "rating": "★",
+        "stars": 1,
+        "date": "6.25～6.26",
+        "duration": "2:03",
+        "words": "9.6",
+        "line": 62
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "re86d614287",
+    "title": "中华帝国的衰落",
+    "author": "魏斐德",
+    "key": "中华帝国的衰落|魏斐德",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "魏斐德",
+        "category": "历史",
+        "rating": "★",
+        "stars": 1,
+        "date": "",
+        "duration": "",
+        "words": "15.7",
+        "line": 101
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r7ddd3718d6",
+    "title": "投资者的未来",
+    "author": "Jeremy J. Siegel",
+    "key": "投资者的未来|jeremyjsiegel",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "Jeremy J. Siegel",
+        "category": "投资",
+        "rating": "★",
+        "stars": 1,
+        "date": "1.27～7.8",
+        "duration": "0:56",
+        "words": "16.5",
+        "line": 104
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rf95d785e8c",
+    "title": "价值投资者的护城河",
+    "author": "Torkell T. Eide",
+    "key": "价值投资者的护城河|torkellteide",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "Torkell T. Eide",
+        "category": "投资",
+        "rating": "★",
+        "stars": 1,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 153
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "ra71775a5d5",
+    "title": "征服市场的人：西蒙斯传",
+    "author": "格里高利·祖克曼",
+    "key": "征服市场的人西蒙斯传|格里高利祖克曼",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "格里高利·祖克曼",
+        "category": "传记",
+        "rating": "★",
+        "stars": 1,
+        "date": "5.11～5.12",
+        "duration": "2",
+        "words": "21.9",
+        "line": 157
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rc4a81f656a",
+    "title": "道路与梦想：我与万科20年",
+    "author": "王石",
+    "key": "道路与梦想我与万科20年|王石",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "王石",
+        "category": "传记",
+        "rating": "★",
+        "stars": 1,
+        "date": "5.12～5.28",
+        "duration": "4:34",
+        "words": "18.5",
+        "line": 158
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r736247ecc7",
+    "title": "看透银行：投资银行股从入门到精通",
+    "author": "谷子地",
+    "key": "看透银行投资银行股从入门到精通|谷子地",
+    "private": false,
+    "records": [
+      {
+        "year": "2023",
+        "author": "谷子地",
+        "category": "投资",
+        "rating": "★",
+        "stars": 1,
+        "date": "11.2",
+        "duration": "1:52",
+        "words": "13.2",
+        "line": 171
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r88f40ea533",
+    "title": "看穿十大行业",
+    "author": "雪球",
+    "key": "看穿十大行业|雪球",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "雪球",
+        "category": "投资",
+        "rating": "★",
+        "stars": 1,
+        "date": "1.7～1.8",
+        "duration": "2:46",
+        "words": "",
+        "line": 197
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r61ba3b9286",
+    "title": "腾讯传",
+    "author": "吴晓波",
+    "key": "腾讯传|吴晓波",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "吴晓波",
+        "category": "历史",
+        "rating": "★",
+        "stars": 1,
+        "date": "2.18～2.21",
+        "duration": "4:16",
+        "words": "21.6",
+        "line": 201
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r6059d7f986",
+    "title": "寻找百倍医药股",
+    "author": "Keynes",
+    "key": "寻找百倍医药股|keynes",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "Keynes",
+        "category": "投资",
+        "rating": "★",
+        "stars": 1,
+        "date": "2.16～2.19",
+        "duration": "5:56",
+        "words": "",
+        "line": 202
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r3fefaa08ab",
+    "title": "100倍超级强势股",
+    "author": "Jesse C.Stine",
+    "key": "100倍超级强势股|jessecstine",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "Jesse C.Stine",
+        "category": "投资",
+        "rating": "★",
+        "stars": 1,
+        "date": "2.23～2.25",
+        "duration": "3:15",
+        "words": "16.5",
+        "line": 204
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "ra05153b4ef",
+    "title": "你所不知道的冰冷的经济真相",
+    "author": "袁浩",
+    "key": "你所不知道的冰冷的经济真相|袁浩",
+    "private": false,
+    "records": [
+      {
+        "year": "2022",
+        "author": "袁浩",
+        "category": "投资",
+        "rating": "★",
+        "stars": 1,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 226
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r3bb05b31c8",
+    "title": "货币战争",
+    "author": "宋鸿兵",
+    "key": "货币战争|宋鸿兵",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "宋鸿兵",
+        "category": "历史",
+        "rating": "★",
+        "stars": 1,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 250
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r7afa39696e",
+    "title": "摆渡人",
+    "author": "克莱儿·麦克福尔",
+    "key": "摆渡人|克莱儿麦克福尔",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "克莱儿·麦克福尔",
+        "category": "文学",
+        "rating": "★",
+        "stars": 1,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 253
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r74f595522b",
+    "title": "如何阅读一本书",
+    "author": "莫提默·J. 艾德勒 / 查尔斯",
+    "key": "如何阅读一本书|莫提默j艾德勒查尔斯",
+    "private": false,
+    "records": [
+      {
+        "year": "2021",
+        "author": "莫提默·J. 艾德勒 / 查尔斯",
+        "category": "文学",
+        "rating": "★",
+        "stars": 1,
+        "date": "",
+        "duration": "",
+        "words": "25.3",
+        "line": 260
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "rfc882fe019",
+    "title": "性学三论",
+    "author": "弗洛伊德",
+    "key": "性学三论|弗洛伊德",
+    "private": false,
+    "records": [
+      {
+        "year": "2018",
+        "author": "弗洛伊德",
+        "category": "心理学",
+        "rating": "★",
+        "stars": 1,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 325
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r7980a13410",
+    "title": "人类群星闪耀时",
+    "author": "斯蒂芬·茨威格",
+    "key": "人类群星闪耀时|斯蒂芬茨威格",
+    "private": false,
+    "records": [
+      {
+        "year": "2018",
+        "author": "斯蒂芬·茨威格",
+        "category": "传记",
+        "rating": "★",
+        "stars": 1,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 332
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r765d2ab64c",
+    "title": "连城诀",
+    "author": "金庸",
+    "key": "连城诀|金庸",
+    "private": false,
+    "records": [
+      {
+        "year": "2018",
+        "author": "金庸",
+        "category": "文学",
+        "rating": "★",
+        "stars": 1,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 334
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r5e08857a63",
+    "title": "汤姆叔叔的小屋",
+    "author": "斯托夫人",
+    "key": "汤姆叔叔的小屋|斯托夫人",
+    "private": false,
+    "records": [
+      {
+        "year": "2017",
+        "author": "斯托夫人",
+        "category": "文学",
+        "rating": "★",
+        "stars": 1,
+        "date": "",
+        "duration": "",
+        "words": "",
+        "line": 373
+      }
+    ],
+    "existing_cover": false
+  },
+  {
+    "id": "r10edb331ce",
+    "title": "期权、期货及其他衍生产品（第11版）",
+    "author": "John H, Hull",
+    "key": "期权期货及其他衍生产品第11版|johnhhull",
+    "private": false,
+    "records": [
+      {
+        "year": "2024",
+        "author": "John H, Hull",
+        "category": "投资",
+        "rating": "",
+        "stars": 0,
+        "date": "",
+        "duration": "",
+        "words": "62.2",
+        "line": 97
+      }
+    ],
+    "existing_cover": false
+  }
+]

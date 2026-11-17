@@ -1,0 +1,2392 @@
+
+
+<!DOCTYPE html>
+<html lang="zh-cmn-Hans" class=" book-new-nav">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <title>
+  万物枯荣 (豆瓣)
+ </title>
+  <script>
+!function(doc){
+
+var setCookie = function(dict, days, path) {
+  var date = new Date(), expires, key;
+  days = days || 30;
+  path = path || '/';
+  date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+  expires = '; expires=' + date.toGMTString();
+  for (key in dict){
+    doc.cookie = key + '=' + dict[key] + expires + '; path=' + path;
+  }
+},
+
+getCookie = function(name) {
+  var na = name + '=', c, i, len, ca = doc.cookie.split(';');
+  for (i = 0, len = ca.length; i < len; i++) {
+    c = ca[i].replace(/^\s+|\s+$/g, '');
+    if (c.indexOf(na) == 0) {
+      return c.substring(na.length, c.length).replace(/\"/g, '');
+    }
+  }
+  return null;
+},
+
+origWrite = doc.write,
+
+whiteList = {
+  'douban.com': 1,
+  'douban.fm': 1,
+  'google.com': 1,
+  'google.cn': 1,
+  'googleapis.com': 1,
+  'gmaptiles.co.kr': 1,
+  'gstatic.com': 1,
+  'gstatic.cn': 1,
+  'google-analytics.com': 1,
+  'googleadservices.com': 1
+},
+
+report = function(reason, env) {
+  var img = new Image();
+  img.onload = function(){};
+  img.src = 'https://www.douban.com/j/except_report?kind=ra022&reason='
+    + encodeURIComponent(reason)
+    + '&environment=' + encodeURIComponent(env);
+},
+
+write = function(value) {
+  try {
+    origWrite.call(doc, value);
+  } catch (_e) {
+    origWrite(value);
+  }
+},
+
+_RE_SCRIPTS = /<script.*?src\=["']?([^"'\s>]+)/ig,
+_RE_DOMAIN = /http:\/\/(.+?)\.([^\/]+).+/i;
+
+doc.writeln = doc.write = function(value) {
+  var fileUrl = _RE_SCRIPTS.exec(value), fileDomain;
+
+  // 若不是打印script跳过
+  if (!fileUrl) {
+    write(value);
+    return;
+  }
+
+  // 若是本地地址跳过
+  fileDomain = _RE_DOMAIN.exec(fileUrl[1]);
+  if (!fileDomain) {
+    write(value);
+    return;
+  }
+
+  // 白名单域下文件跳过
+  if (whiteList[fileDomain[2]]) {
+    write(value);
+    return;
+  }
+
+  if (getCookie('hj') === 'tqs') {
+    return;
+  }
+
+  // 被劫持状态
+  report(fileUrl[1], location.href);
+
+  // 保存状态并自动刷新页面
+  setCookie({'hj': 'tqs'}, 1);
+  setTimeout(function() {
+    location.replace(location.href);
+  }, 50);
+};
+
+}(document);
+</script>
+
+  
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="Sun, 6 Mar 2005 01:00:00 GMT">
+  <meta name="referrer" content="always">
+  <meta name="renderer" content="webkit">
+  
+<meta http-equiv="mobile-agent" content="format=html5; url=https://m.douban.com/book/subject/26358781/">
+<meta name="keywords" content="万物枯荣,雷立刚,人民文学出版社,2015-1-1,简介,作者,书评,论坛,推荐,二手">
+<meta name="description" content="图书万物枯荣 介绍、书评、论坛及推荐 ">
+
+  <script>var _head_start = new Date();</script>
+  
+  <link href="https://asset.doubanio.com/cuphead/vendors/css/douban.d574f4d637c8.css" rel="stylesheet" type="text/css">
+  <link href="https://asset.doubanio.com/cuphead/book-static/common/master.6198c.css" rel="stylesheet" type="text/css">
+
+  <link href="https://asset.doubanio.com/cuphead/book-static/base/init.e399f.css" rel="stylesheet">
+  <style type="text/css"></style>
+  <script src="https://asset.doubanio.com/cuphead/vendors/js/jquery-1.10.2.min.c3a7b608ebfa.js"></script>
+  <script src="https://asset.doubanio.com/cuphead/vendors/js/douban.751471eacdfd.js"></script>
+  <script src="https://asset.doubanio.com/cuphead/book-static/common/master.ca055.js"></script>
+  
+
+  
+  <link rel="stylesheet" href="https://asset.doubanio.com/cuphead/vendors/css/lib/jquery.snippet.50e64f4a5278.css">
+  <link rel="stylesheet" href="https://asset.doubanio.com/cuphead/book-static/subject/index.616aa.css">
+  <link rel="stylesheet" href="https://asset.doubanio.com/cuphead/vendors/css/ui/dialog.9555696fa4ab.css">
+  <script src="https://asset.doubanio.com/cuphead/vendors/js/lib/jquery.snippet.c3a2f18659b4.js"></script>
+  <script src="https://asset.doubanio.com/cuphead/vendors/js/ui/dialog.06a98628f9c7.js"></script>
+  <script src="https://asset.doubanio.com/cuphead/book-static/mod/hide.dd5b3.js"></script>
+  <script src="https://asset.doubanio.com/cuphead/book-static/subject/unfold.55bcc.js"></script>
+    <link rel="alternate" href="https://book.douban.com/feed/subject/26358781/reviews" type="application/rss+xml" title="RSS">
+  <style type="text/css"> h2 {color: #007722;} </style>
+  <script type='text/javascript'>
+    var _vds = _vds || [];
+    (function(){ _vds.push(['setAccountId', '22c937bbd8ebd703f2d8e9445f7dfd03']);
+        _vds.push(['setCS1','user_id','0']);
+            (function() {var vds = document.createElement('script');
+                vds.type='text/javascript';
+                vds.async = true;
+                vds.src = ('https:' == document.location.protocol ? 'https://' : 'http://') + 'dn-growing.qbox.me/vds.js';
+                var s = document.getElementsByTagName('script')[0];
+                s.parentNode.insertBefore(vds, s);
+            })();
+    })();
+</script>
+
+  
+  <script type='text/javascript'>
+    var _vwo_code=(function(){
+      var account_id=249272,
+          settings_tolerance=2000,
+          library_tolerance=2500,
+          use_existing_jquery=false,
+          // DO NOT EDIT BELOW THIS LINE
+          f=false,d=document;return{use_existing_jquery:function(){return use_existing_jquery;},library_tolerance:function(){return library_tolerance;},finish:function(){if(!f){f=true;var a=d.getElementById('_vis_opt_path_hides');if(a)a.parentNode.removeChild(a);}},finished:function(){return f;},load:function(a){var b=d.createElement('script');b.src=a;b.type='text/javascript';b.innerText;b.onerror=function(){_vwo_code.finish();};d.getElementsByTagName('head')[0].appendChild(b);},init:function(){settings_timer=setTimeout('_vwo_code.finish()',settings_tolerance);var a=d.createElement('style'),b='body{opacity:0 !important;filter:alpha(opacity=0) !important;background:none !important;}',h=d.getElementsByTagName('head')[0];a.setAttribute('id','_vis_opt_path_hides');a.setAttribute('type','text/css');if(a.styleSheet)a.styleSheet.cssText=b;else a.appendChild(d.createTextNode(b));h.appendChild(a);this.load('//dev.visualwebsiteoptimizer.com/j.php?a='+account_id+'&u='+encodeURIComponent(d.URL)+'&r='+Math.random());return settings_timer;}};}());_vwo_settings_timer=_vwo_code.init();
+  </script>
+
+  
+
+
+<script type="application/ld+json">
+{
+  "@context":"http://schema.org",
+  "@type":"Book",
+  "workExample": [],
+  "name" : "万物枯荣",
+  "author": 
+  [
+    {
+      "@type": "Person",
+      "name": "雷立刚"
+    }
+  ]
+,
+  "url" : "https://book.douban.com/subject/26358781/",
+  "isbn" : "9787020106158",
+  "sameAs": "https://book.douban.com/subject/26358781/"
+}
+</script>
+
+  
+  
+  <meta property="og:title" content="万物枯荣" />
+  <meta property="og:description" content="1996年，我全无背景地靠自己的成绩去考公务员，考进了某省级机关单位，当年全民炒股，机关特色的炒股让我看到了很多背后的人生。2001年厌倦了机关，辞职后投奔股市去寻找火红的人生，和校花简潞的爱情及婚姻..." />
+  <meta property="og:site_name" content="豆瓣" />
+  <meta property="og:url" content="https://book.douban.com/subject/26358781/" />
+  <meta property="og:image" content="https://img3.doubanio.com/view/subject/l/public/s28040920.jpg" />
+  <meta property="og:type" content="book" />
+      <meta property="book:author" content="雷立刚" />
+  <meta property="book:isbn" content="9787020106158" />
+
+
+  <script>  </script>
+  <style type="text/css">
+#db-discussion-section .olt { margin-bottom: 7px; }
+</style>
+
+  <link rel="shortcut icon" href="https://img3.doubanio.com/favicon.ico" type="image/x-icon">
+</head>
+<body>
+  
+    <script>var _body_start = new Date();</script>
+    
+  
+
+
+
+    <link href="//asset.doubanio.com/cuphead/nav/2.0.0/shire/bundle.css" rel="stylesheet" type="text/css">
+
+
+
+<div id="db-global-nav" class="global-nav">
+  <div class="bd">
+    
+<div class="top-nav-info">
+  <a href="https://accounts.douban.com/passport/login?source=book" class="nav-login" rel="nofollow">登录/注册</a>
+</div>
+
+
+    <div class="top-nav-doubanapp">
+  <a href="https://www.douban.com/doubanapp/app?channel=top-nav" class="lnk-doubanapp">下载豆瓣客户端</a>
+  <div id="doubanapp-tip">
+    <a href="https://www.douban.com/doubanapp/app?channel=qipao" class="tip-link">豆瓣 <span class="version">6.0</span> 全新发布</a>
+    <a href="javascript: void 0;" class="tip-close">×</a>
+  </div>
+  <div id="top-nav-appintro" class="more-items">
+    <p class="appintro-title">豆瓣</p>
+    <p class="qrcode">扫码直接下载</p>
+    <div class="download">
+      <a href="https://www.douban.com/doubanapp/redirect?channel=top-nav&direct_dl=1&download=iOS">iPhone</a>
+      <span>·</span>
+      <a href="https://www.douban.com/doubanapp/redirect?channel=top-nav&direct_dl=1&download=Android" class="download-android">Android</a>
+    </div>
+  </div>
+</div>
+
+    
+
+
+<div class="global-nav-items">
+  <ul>
+    <li class="">
+      <a href="https://www.douban.com" target="_blank" data-moreurl-dict="{&quot;from&quot;:&quot;top-nav-click-main&quot;,&quot;uid&quot;:&quot;0&quot;}">豆瓣</a>
+    </li>
+    <li class="on">
+      <a href="https://book.douban.com"  data-moreurl-dict="{&quot;from&quot;:&quot;top-nav-click-book&quot;,&quot;uid&quot;:&quot;0&quot;}">读书</a>
+    </li>
+    <li class="">
+      <a href="https://movie.douban.com" target="_blank" data-moreurl-dict="{&quot;from&quot;:&quot;top-nav-click-movie&quot;,&quot;uid&quot;:&quot;0&quot;}">电影</a>
+    </li>
+    <li class="">
+      <a href="https://music.douban.com" target="_blank" data-moreurl-dict="{&quot;from&quot;:&quot;top-nav-click-music&quot;,&quot;uid&quot;:&quot;0&quot;}">音乐</a>
+    </li>
+    <li class="">
+      <a href="https://www.douban.com/podcast/" target="_blank" data-moreurl-dict="{&quot;from&quot;:&quot;top-nav-click-podcast&quot;,&quot;uid&quot;:&quot;0&quot;}">播客</a>
+    </li>
+    <li class="">
+      <a href="https://www.douban.com/location" target="_blank" data-moreurl-dict="{&quot;from&quot;:&quot;top-nav-click-location&quot;,&quot;uid&quot;:&quot;0&quot;}">同城</a>
+    </li>
+    <li class="">
+      <a href="https://www.douban.com/group" target="_blank" data-moreurl-dict="{&quot;from&quot;:&quot;top-nav-click-group&quot;,&quot;uid&quot;:&quot;0&quot;}">小组</a>
+    </li>
+    <li class="">
+      <a href="https://read.douban.com&#47;?dcs=top-nav&amp;dcm=douban" target="_blank" data-moreurl-dict="{&quot;from&quot;:&quot;top-nav-click-read&quot;,&quot;uid&quot;:&quot;0&quot;}">阅读</a>
+    </li>
+    <li class="">
+      <a href="https://fm.douban.com&#47;?from_=shire_top_nav" target="_blank" data-moreurl-dict="{&quot;from&quot;:&quot;top-nav-click-fm&quot;,&quot;uid&quot;:&quot;0&quot;}">FM</a>
+    </li>
+    <li class="">
+      <a href="https://time.douban.com&#47;?dt_time_source=douban-web_top_nav" target="_blank" data-moreurl-dict="{&quot;from&quot;:&quot;top-nav-click-time&quot;,&quot;uid&quot;:&quot;0&quot;}">时间</a>
+    </li>
+    <li class="">
+      <a href="https://market.douban.com&#47;?utm_campaign=douban_top_nav&amp;utm_source=douban&amp;utm_medium=pc_web" target="_blank" data-moreurl-dict="{&quot;from&quot;:&quot;top-nav-click-market&quot;,&quot;uid&quot;:&quot;0&quot;}">豆品</a>
+    </li>
+  </ul>
+</div>
+
+  </div>
+</div>
+<script>
+  ;window._GLOBAL_NAV = {
+    DOUBAN_URL: "https://www.douban.com",
+    N_NEW_NOTIS: 0,
+    N_NEW_DOUMAIL: 0
+  };
+</script>
+
+
+
+    <script src="//asset.doubanio.com/cuphead/nav/2.0.0/shire/bundle.js" defer="defer"></script>
+
+
+
+
+  
+
+
+    <link href="//asset.doubanio.com/cuphead/nav/2.0.0/book/bundle.css" rel="stylesheet" type="text/css">
+
+
+
+
+<div id="db-nav-book" class="nav">
+  <div class="nav-wrap">
+  <div class="nav-primary">
+    <div class="nav-logo">
+      <a href="https:&#47;&#47;book.douban.com">豆瓣读书</a>
+    </div>
+    <div class="nav-search">
+      <form action="https:&#47;&#47;search.douban.com&#47;book/subject_search" method="get">
+        <fieldset>
+          <legend>搜索：</legend>
+          <label for="inp-query">
+          </label>
+          <div class="inp"><input id="inp-query" name="search_text" size="22" maxlength="60" placeholder="书名、作者、ISBN" value=""></div>
+          <div class="inp-btn"><input type="submit" value="搜索"></div>
+          <input type="hidden" name="cat" value="1001" />
+        </fieldset>
+      </form>
+    </div>
+  </div>
+  </div>
+  <div class="nav-secondary">
+    
+
+<div class="nav-items">
+  <ul>
+    <li    ><a href="https://book.douban.com/cart/"
+     >购书单</a>
+    </li>
+    <li    ><a href="https://read.douban.com/ebooks/?dcs=book-nav&dcm=douban"
+            target="_blank"
+     >电子图书</a>
+    </li>
+    <li    ><a href="https://book.douban.com/annual/2025/?fullscreen=1&dt_from=navigation"
+            target="_blank"
+     >2025年度榜单</a>
+    </li>
+    <li    ><a href="https://c9.douban.com/app/standbyme-2025/?autorotate=false&fullscreen=true&hidenav=true&monitor_screenshot=true&dt_from=web_navigation"
+            target="_blank"
+     >2025年度报告</a>
+    </li>
+  </ul>
+</div>
+
+    <a href="https://book.douban.com/annual/2025/?fullscreen=1&&dt_from=book_navigation" class="bookannual"></a>
+  </div>
+</div>
+
+<script id="suggResult" type="text/x-jquery-tmpl">
+  <li data-link="{{= url}}">
+            <a href="{{= url}}" onclick="moreurl(this, {from:'book_search_sugg', query:'{{= keyword }}', subject_id:'{{= id}}', i: '{{= index}}', type: '{{= type}}'})">
+            <img src="{{= pic}}" width="40" />
+            <div>
+                <em>{{= title}}</em>
+                {{if year}}
+                    <span>{{= year}}</span>
+                {{/if}}
+                <p>
+                {{if type == "b"}}
+                    {{= author_name}}
+                {{else type == "a" }}
+                    {{if en_name}}
+                        {{= en_name}}
+                    {{/if}}
+                {{/if}}
+                 </p>
+            </div>
+        </a>
+        </li>
+  </script>
+
+
+
+
+    <script src="//asset.doubanio.com/cuphead/nav/2.0.0/book/bundle.js" defer="defer"></script>
+
+
+
+
+    <div id="wrapper">
+        
+
+
+    <h1 class="title">
+      <span property="v:itemreviewed">万物枯荣</span>
+      <div class="clear"></div>
+    </h1>
+
+    <h2 class="subtitle">
+      <span property="v:subtitle">看这个翻过百倍的股民</span>
+    </h2>
+
+        
+  <div id="content">
+    
+    <div class="grid-16-8 clearfix">
+      
+      <div class="article">
+<div class="indent">
+  <div class="subjectwrap clearfix">
+    
+    
+
+
+
+<div class="subject clearfix">
+<div id="mainpic">
+
+  
+
+  <a class="nbg"
+      href="https://img3.doubanio.com/view/subject/l/public/s28040920.jpg" title="万物枯荣">
+    <img src="https://img3.doubanio.com/view/subject/s/public/s28040920.jpg" title="点击看大图" alt="万物枯荣"
+       rel="v:photo" style="max-width: 135px;max-height: 200px;">
+  </a>
+</div>
+
+
+
+<div id="info">
+
+
+
+    
+    
+  
+    <span>
+      <span class="pl"> 作者</span>:
+        
+        
+        <a href="/search/%E9%9B%B7%E7%AB%8B%E5%88%9A">雷立刚</a>
+    </span><br/>
+
+    
+    
+  
+
+    
+    
+  
+
+    
+    
+  
+
+    
+    
+  
+
+    
+    
+  
+
+    
+    
+  
+    <span class="pl">出版社:</span>
+      <a href="https://book.douban.com/press/2287">人民文学出版社</a>
+    <br>
+
+    
+    
+  
+
+    
+    
+  
+    <span class="pl">出版时间:</span> 2015-1<br/>
+
+    
+    
+  
+    
+      
+      <span class="pl">ISBN:</span> 9787020106158<br/>
+
+    
+    
+  
+
+    
+    
+  
+    <span class="pl">页数:</span> 248<br/>
+
+    
+    
+  
+    <span class="pl">装帧:</span> 平装<br/>
+
+    
+    
+  
+    <span class="pl">定价:</span> CNY 28.00<br/>
+
+    
+    
+  
+
+    
+    
+  
+
+
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+        
+
+
+
+
+<div id="interest_sectl">
+  <div class="rating_wrap clearbox" rel="v:rating">
+    <div class="rating_logo">
+            豆瓣评分
+    </div>
+    <div class="rating_self clearfix" typeof="v:Rating">
+      <strong class="ll rating_num" property="v:average"> 7.7 </strong>
+      <span property="v:best" content="10.0"></span>
+      <div class="rating_right ">
+          <div class="ll bigstar40"></div>
+            <div class="rating_sum">
+                <span>
+                    <a href="comments" class="rating_people"><span property="v:votes">160</span>人评价</a>
+                </span>
+            </div>
+
+      </div>
+    </div>
+          
+            
+            
+<span class="stars5 starstop" title="力荐">
+    5星
+</span>
+
+            
+<div class="power" style="width:55px"></div>
+
+            <span class="rating_per">31.9%</span>
+            <br>
+            
+            
+<span class="stars4 starstop" title="推荐">
+    4星
+</span>
+
+            
+<div class="power" style="width:64px"></div>
+
+            <span class="rating_per">36.9%</span>
+            <br>
+            
+            
+<span class="stars3 starstop" title="还行">
+    3星
+</span>
+
+            
+<div class="power" style="width:37px"></div>
+
+            <span class="rating_per">21.9%</span>
+            <br>
+            
+            
+<span class="stars2 starstop" title="较差">
+    2星
+</span>
+
+            
+<div class="power" style="width:5px"></div>
+
+            <span class="rating_per">3.1%</span>
+            <br>
+            
+            
+<span class="stars1 starstop" title="很差">
+    1星
+</span>
+
+            
+<div class="power" style="width:10px"></div>
+
+            <span class="rating_per">6.3%</span>
+            <br>
+  </div>
+</div>
+
+  </div>
+  
+      
+
+
+
+
+
+
+  
+  <div id="interest_sect_level" class="clearfix">
+      <a href="#" rel="nofollow" class="j a_show_login colbutt ll" name="pbtn-26358781-wish">
+        <span>
+          
+<form method="POST" action="https://www.douban.com/register?reason=collectwish" class="miniform">
+    <input type="submit" class="minisubmit j  " value="想读" title="" />
+</form>
+
+        </span>
+      </a>
+      <a href="#" rel="nofollow" class="j a_show_login colbutt ll" name="pbtn-26358781-do">
+        <span>
+          
+<form method="POST" action="https://www.douban.com/register?reason=collectdo" class="miniform">
+    <input type="submit" class="minisubmit j  " value="在读" title="" />
+</form>
+
+        </span>
+      </a>
+      <a href="#" rel="nofollow" class="j a_show_login colbutt ll" name="pbtn-26358781-collect">
+        <span>
+          
+<form method="POST" action="https://www.douban.com/register?reason=collectcollect" class="miniform">
+    <input type="submit" class="minisubmit j  " value="读过" title="" />
+</form>
+
+        </span>
+      </a>
+    <div class="ll j a_stars">
+        
+
+<span class="j a_stars">
+  <span class="rate_stars">
+    评价: 
+    <span id="rating">
+        <span id="stars" data-solid="https://asset.doubanio.com/cuphead/vendors/pics/rating_icons/star_onmouseover.5aefaae95c8e.png" data-hollow="https://asset.doubanio.com/cuphead/vendors/pics/rating_icons/star_hollow_hover.766925c61764.png">        <a href="https://www.douban.com/accounts/passport/login?source=book" class="j a_show_login" name="pbtn-26358781-1"><img src="https://asset.doubanio.com/cuphead/vendors/pics/rating_icons/star_hollow_hover.766925c61764.png" id="star1" width="16" height="16" /></a>        <a href="https://www.douban.com/accounts/passport/login?source=book" class="j a_show_login" name="pbtn-26358781-2"><img src="https://asset.doubanio.com/cuphead/vendors/pics/rating_icons/star_hollow_hover.766925c61764.png" id="star2" width="16" height="16" /></a>        <a href="https://www.douban.com/accounts/passport/login?source=book" class="j a_show_login" name="pbtn-26358781-3"><img src="https://asset.doubanio.com/cuphead/vendors/pics/rating_icons/star_hollow_hover.766925c61764.png" id="star3" width="16" height="16" /></a>        <a href="https://www.douban.com/accounts/passport/login?source=book" class="j a_show_login" name="pbtn-26358781-4"><img src="https://asset.doubanio.com/cuphead/vendors/pics/rating_icons/star_hollow_hover.766925c61764.png" id="star4" width="16" height="16" /></a>        <a href="https://www.douban.com/accounts/passport/login?source=book" class="j a_show_login" name="pbtn-26358781-5"><img src="https://asset.doubanio.com/cuphead/vendors/pics/rating_icons/star_hollow_hover.766925c61764.png" id="star5" width="16" height="16" /></a>      </span>
+      <span id="rateword" class="pl"></span>
+      <input id="n_rating" type="hidden" value=""
+          />
+    </span>
+  </span>
+</span>
+
+
+
+
+
+
+    </div>
+  </div>
+
+
+  
+
+
+
+
+
+
+
+  
+  <div class="gtleft">
+    <ul class="ul_subject_menu bicelink color_gray pt6 clearfix">
+        <li>
+          <img src="https://asset.doubanio.com/cuphead/vendors/pics/add-review.ddc19c8ee7cd.gif" />&nbsp;
+          <a class="j a_show_login" href="https://www.douban.com/topic/create?subtype=annotation&hobbit_id=50310&subject_id=26358781" rel="nofollow">写笔记</a>
+        </li>
+
+        <li>
+          <img src="https://asset.doubanio.com/cuphead/vendors/pics/add-review.ddc19c8ee7cd.gif" />&nbsp;<a class="j a_show_login" href="https://book.douban.com/subject/26358781/new_review" rel="nofollow">写书评</a>
+        </li>
+
+        <li>
+
+<span class="rr">
+
+
+    <img src="https://img3.doubanio.com/f/shire/46e66a46baff206223e608c521bb3724536b03b6/pics/add-cart.gif" />
+      <a class="j a_show_login" href="https://www.douban.com/accounts/passport/login?source=book" rel="nofollow">加入购书单</a>
+  <span class="hidden">已在<a href="https://book.douban.com/cart">购书单</a></span>
+</span><br class="clearfix" />
+</li>
+
+
+        
+        
+    
+    <li class="rec" id="C-26358781">
+        <a href="#" data-url="https://book.douban.com/subject/26358781/" data-desc="" data-title="书籍《万物枯荣》 (来自豆瓣) " data-pic="https://img3.doubanio.com/view/subject/l/public/s28040920.jpg" class="bn-sharing ">分享到</a> &nbsp;&nbsp;
+    </li>
+    <script>
+      window.DoubanShareIcons = "https://asset.doubanio.com/cuphead/vendors/pics/ic_shares.35a4f36ce2d9.png";
+    </script>
+    <script src="https://asset.doubanio.com/cuphead/vendors/js/lib/sharebutton.109707719786.js"></script>
+
+    </ul>
+  </div>
+
+
+
+
+
+    
+
+
+
+
+
+
+
+<div class="rec-sec">
+
+    <span class="rec">
+
+<a href="https://www.douban.com/accounts/register?reason=collect" class="j a_show_login lnk-sharing lnk-douban-sharing">推荐</a>
+</span>
+</div>
+
+
+<script>
+  //bind events for collection button.
+  $('.collect_btn', '#interest_sect_level').each(function(){
+      Douban.init_collect_btn(this);
+  });
+</script>
+
+</div>
+
+<br clear="all">
+<div id="collect_form_26358781"></div>
+<div class="related_info">
+  
+
+
+
+
+
+
+  
+
+  <h2>
+    <span>内容简介</span>
+      &nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;
+
+  </h2>
+
+
+
+<div class="indent" id="link-report">
+    
+      <div>
+        <style type="text/css" media="screen">
+.intro p{text-indent:2em;word-break:normal;}
+</style>
+<div class="intro">
+    <p>1996年，我全无背景地靠自己的成绩去考公务员，考进了某省级机关单位，当年全民炒股，机关特色的炒股让我看到了很多背后的人生。2001年厌倦了机关，辞职后投奔股市去寻找火红的人生，和校花简潞的爱情及婚姻的经历，真实再现了那个年代青年人的人生选择和激情。</p>    <p>辞职后，我的财富和家庭全面瓦解，只能租房炒股。后来北漂挣到一笔钱，付了一套房的首付，在某民办大学教书糊口，在人生的低谷收获了一段新的爱情。2005年，卖房炒股，在股市上体会到了暴起暴落的人生，爱情同时也被雨打风吹去。</p>    <p>作品的特色在于超强的时代感和命运感，真实地展示了那一代的青春之路。另一个特色在于十年间网络上边走边写的过程，在与众多读者的互动中寻找地气。在一无所有中寻找未来，在失去一切后拷问终极的人生意义。</p></div>
+
+      </div>
+    
+
+</div>
+
+
+  
+
+
+
+
+<link rel="stylesheet" href="https://asset.doubanio.com/cuphead/book-static/subject/authors_section.6a54a.css">
+
+
+  
+
+
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+    
+  
+
+  <h2>
+    <span>作者简介</span>
+      &nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;
+
+  </h2>
+
+
+
+      <div class="indent">
+          
+            <div>
+            <style type="text/css" media="screen">
+.intro p{text-indent:2em;word-break:normal;}
+</style>
+<div class="intro">
+    <p>雷立刚，财经网站知名博主，网络文学领域代表作家之一，出版过6本文学作品，其中长篇小说《秦盈》获得2001年度网络文学大赛金奖，长篇小说《曼陀罗》获得第8届巴金文学奖，长篇小说《小旅馆》获得2012年天涯文学10万元大奖。在《今天》、《北京文学》、《青年文学》、《山花》、《天涯》、《时代文学》等海内外著名刊物上有中短篇小说数十万字发表，在《视界》、《散文》等重要期刊上有文论发表。国内著名期刊《天涯》杂志在2001年第三期专门推出“雷立刚小说诗歌专辑”，其中的诗歌《乌鸦》被中国作家协会创作研究部收入《2001年度中国最佳诗选》。</p></div>
+
+            </div>
+      </div>
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+  
+
+
+
+
+
+
+  
+
+  
+
+
+  
+
+
+<link rel="stylesheet" href="https://img3.doubanio.com/f/verify/a5bc0bc0aea4221d751bc4809fd4b0a1075ad25e/entry_creator/dist/author_subject/style.css">
+
+<div id="author_subject" class="author-wrapper">
+  <div class="loading"></div>
+</div>
+
+<script type="text/javascript">
+  var answerObj = {
+    TYPE: 'book',
+    SUBJECT_ID: '26358781',
+    ISALL: 'False' || false,
+    USER_ID: 'None'
+  }
+</script>
+<!-- 使用 vendors 提供的 react & react-dom -->
+<script src="https://asset.doubanio.com/cuphead/vendors/vendors.eb7843a820c8.js"></script>
+<script src="https://asset.doubanio.com/cuphead/vendors/shared_rc.58ad7fd5ec7e.js"></script>
+<script type="text/javascript" src="https://img3.doubanio.com/f/verify/8dd6d3ac1c371b82dc57c20713f8713c4b5e2d2c/entry_creator/dist/author_subject/index.js"></script>
+
+
+  
+      
+
+
+
+
+
+<link rel="stylesheet" href="https://asset.doubanio.com/cuphead/book-static/subject/blockquote-list.ddba7.css"/>
+
+
+
+  
+      
+
+
+
+
+
+  
+      
+
+
+
+
+  
+
+
+
+
+<div id="db-rec-section" class="block5 subject_show knnlike">
+  
+  
+  
+
+  <h2>
+    <span>喜欢读&#34;万物枯荣&#34;的人也喜欢</span>
+      &nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;
+
+  </h2>
+
+
+  <div class="content clearfix">
+      
+      <dl>
+        <dt>
+            <a href="https://book.douban.com/subject/26763418/" onclick="moreurl(this, {'total': 10, 'clicked': '26763418', 'pos': 0, 'identifier': 'book-rec-books'})"><img class="m_sub_img" src="https://img3.doubanio.com/view/subject/s/public/s28671920.jpg"/></a>
+        </dt>
+        <dd>
+          <a href="https://book.douban.com/subject/26763418/" onclick="moreurl(this, {'total': 10, 'clicked': '26763418', 'pos': 0, 'identifier': 'book-rec-books'})">
+            大牛市·股殇2
+          </a>
+          <span class="subject-rate">8.2</span>
+        </dd>
+      </dl>
+      
+      <dl>
+        <dt>
+            <a href="https://book.douban.com/subject/3774466/" onclick="moreurl(this, {'total': 10, 'clicked': '3774466', 'pos': 1, 'identifier': 'book-rec-books'})"><img class="m_sub_img" src="https://img3.doubanio.com/view/subject/s/public/s6029520.jpg"/></a>
+        </dt>
+        <dd>
+          <a href="https://book.douban.com/subject/3774466/" onclick="moreurl(this, {'total': 10, 'clicked': '3774466', 'pos': 1, 'identifier': 'book-rec-books'})">
+            艾古理论
+          </a>
+          <span class="subject-rate">7.6</span>
+        </dd>
+      </dl>
+      
+      <dl>
+        <dt>
+            <a href="https://book.douban.com/subject/10344802/" onclick="moreurl(this, {'total': 10, 'clicked': '10344802', 'pos': 2, 'identifier': 'book-rec-books'})"><img class="m_sub_img" src="https://img2.doubanio.com/view/subject/s/public/s8491301.jpg"/></a>
+        </dt>
+        <dd>
+          <a href="https://book.douban.com/subject/10344802/" onclick="moreurl(this, {'total': 10, 'clicked': '10344802', 'pos': 2, 'identifier': 'book-rec-books'})">
+            我在私募生存的十二年
+          </a>
+          <span class="subject-rate">7.2</span>
+        </dd>
+      </dl>
+      
+      <dl>
+        <dt>
+            <a href="https://book.douban.com/subject/30526313/" onclick="moreurl(this, {'total': 10, 'clicked': '30526313', 'pos': 3, 'identifier': 'book-rec-books'})"><img class="m_sub_img" src="https://img2.doubanio.com/view/subject/s/public/s33570561.jpg"/></a>
+        </dt>
+        <dd>
+          <a href="https://book.douban.com/subject/30526313/" onclick="moreurl(this, {'total': 10, 'clicked': '30526313', 'pos': 3, 'identifier': 'book-rec-books'})">
+            一剑封喉
+          </a>
+          <span class="subject-rate">6.7</span>
+        </dd>
+      </dl>
+      
+      <dl>
+        <dt>
+            <a href="https://book.douban.com/subject/34786763/" onclick="moreurl(this, {'total': 10, 'clicked': '34786763', 'pos': 4, 'identifier': 'book-rec-books'})"><img class="m_sub_img" src="https://img9.doubanio.com/view/subject/s/public/s33466956.jpg"/></a>
+        </dt>
+        <dd>
+          <a href="https://book.douban.com/subject/34786763/" onclick="moreurl(this, {'total': 10, 'clicked': '34786763', 'pos': 4, 'identifier': 'book-rec-books'})">
+            龙头信仰
+          </a>
+          <span class="subject-rate">7.9</span>
+        </dd>
+      </dl>
+        <dl class="clear"></dl>
+      
+      <dl>
+        <dt>
+            <a href="https://book.douban.com/subject/26981817/" onclick="moreurl(this, {'total': 10, 'clicked': '26981817', 'pos': 5, 'identifier': 'book-rec-books'})"><img class="m_sub_img" src="https://img3.doubanio.com/view/subject/s/public/s29363197.jpg"/></a>
+        </dt>
+        <dd>
+          <a href="https://book.douban.com/subject/26981817/" onclick="moreurl(this, {'total': 10, 'clicked': '26981817', 'pos': 5, 'identifier': 'book-rec-books'})">
+            澄明之境
+          </a>
+          <span class="subject-rate">8.3</span>
+        </dd>
+      </dl>
+      
+      <dl>
+        <dt>
+            <a href="https://book.douban.com/subject/4928906/" onclick="moreurl(this, {'total': 10, 'clicked': '4928906', 'pos': 6, 'identifier': 'book-rec-books'})"><img class="m_sub_img" src="https://img3.doubanio.com/view/subject/s/public/s4428619.jpg"/></a>
+        </dt>
+        <dd>
+          <a href="https://book.douban.com/subject/4928906/" onclick="moreurl(this, {'total': 10, 'clicked': '4928906', 'pos': 6, 'identifier': 'book-rec-books'})">
+            作局
+          </a>
+          <span class="subject-rate">7.8</span>
+        </dd>
+      </dl>
+      
+      <dl>
+        <dt>
+            <a href="https://book.douban.com/subject/25981377/" onclick="moreurl(this, {'total': 10, 'clicked': '25981377', 'pos': 7, 'identifier': 'book-rec-books'})"><img class="m_sub_img" src="https://img9.doubanio.com/view/subject/s/public/s27465195.jpg"/></a>
+        </dt>
+        <dd>
+          <a href="https://book.douban.com/subject/25981377/" onclick="moreurl(this, {'total': 10, 'clicked': '25981377', 'pos': 7, 'identifier': 'book-rec-books'})">
+            投资是一场长途旅行
+          </a>
+          <span class="subject-rate">7.2</span>
+        </dd>
+      </dl>
+      
+      <dl>
+        <dt>
+            <a href="https://book.douban.com/subject/6736549/" onclick="moreurl(this, {'total': 10, 'clicked': '6736549', 'pos': 8, 'identifier': 'book-rec-books'})"><img class="m_sub_img" src="https://img9.doubanio.com/view/subject/s/public/s28356314.jpg"/></a>
+        </dt>
+        <dd>
+          <a href="https://book.douban.com/subject/6736549/" onclick="moreurl(this, {'total': 10, 'clicked': '6736549', 'pos': 8, 'identifier': 'book-rec-books'})">
+            投资高手访谈录
+          </a>
+          <span class="subject-rate">8.0</span>
+        </dd>
+      </dl>
+      
+      <dl>
+        <dt>
+            <a href="https://book.douban.com/subject/26606338/" onclick="moreurl(this, {'total': 10, 'clicked': '26606338', 'pos': 9, 'identifier': 'book-rec-books'})"><img class="m_sub_img" src="https://img3.doubanio.com/view/subject/s/public/s28338203.jpg"/></a>
+        </dt>
+        <dd>
+          <a href="https://book.douban.com/subject/26606338/" onclick="moreurl(this, {'total': 10, 'clicked': '26606338', 'pos': 9, 'identifier': 'book-rec-books'})">
+            股市极客思考录
+          </a>
+          <span class="subject-rate">7.7</span>
+        </dd>
+      </dl>
+        <dl class="clear"></dl>
+  </div>
+</div>
+
+  
+      
+
+
+
+
+<div id="comments-section">
+    <link rel="stylesheet" href="https://asset.doubanio.com/cuphead/vendors/subject-comments/comments-section.914c1e075fa3.css"/>
+    <div class="mod-hd">
+        
+
+        <a class="redbutt j a_show_login rr" href="https://www.douban.com/register?reason=review" rel="nofollow">
+            <span> 我来说两句 </span>
+        </a>
+
+            
+  
+
+  <h2>
+    <span>短评</span>
+      &nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;
+      <span class="pl">&nbsp;(
+          <a href="https://book.douban.com/subject/26358781/comments/">全部 66 条</a>
+        ) </span>
+
+  </h2>
+
+
+    </div>
+    <div class="nav-tab">
+        
+    <div class="tabs-wrapper  line">
+                <a class="short-comment-tabs on-tab"
+                    href="https://book.douban.com/subject/26358781/comments?sort=score"
+                    data-tab="score">热门</a>
+    </div>
+
+    </div>
+    <div id="comment-list-wrapper" class="indent">
+        
+  
+  <div class="comment-list score show" id="score">
+      <ul>
+          
+  <li class="comment-item" data-cid="984706970">
+    <div class="comment">
+      <h3>
+        <span class="comment-vote">
+            <span id="c-984706970" class="vote-count">4</span>
+              <a id="btn-984706970" href="" class="j a_show_login" data-cid="984706970">有用</a>
+
+        </span>
+        <span class="comment-info">
+            <a href="https://www.douban.com/people/worldofpeople/">worldofpeople</a>
+            <span class="user-stars allstar50 rating" title="力荐"></span>
+            <a class="comment-time" href="/comment/984706970/?_spm_id=NzQzNTU2MTI">2015-12-14 20:30:58</a>
+          <span class="comment-location"></span>
+        </span>
+      </h3>
+      <p class="comment-content">
+      
+        <span class="short">令我影响特别深刻的两段话：
+1、风往哪里吹，草就要往哪里倒。年轻的时候，我曾经以为自己是风，可是最后，无数次撞了南墙，我才知道我们原来都只是草。
+2、
+我发现，我这一生，都在追求爱、自由、平等、尊严，也正因此，我费尽千辛万苦，通过炒股这条最艰难的道路试图寻找到它们，然而我却恰恰在这个过程里失去了它们。
+物质的倾向是湮灭灵魂，而灵魂如何抗拒被湮灭的命运？
+我曾鄙视物质，却反被物质压迫，并在危及物质底...</span>
+        <span class="hide-item full">令我影响特别深刻的两段话：
+1、风往哪里吹，草就要往哪里倒。年轻的时候，我曾经以为自己是风，可是最后，无数次撞了南墙，我才知道我们原来都只是草。
+2、
+我发现，我这一生，都在追求爱、自由、平等、尊严，也正因此，我费尽千辛万苦，通过炒股这条最艰难的道路试图寻找到它们，然而我却恰恰在这个过程里失去了它们。
+物质的倾向是湮灭灵魂，而灵魂如何抗拒被湮灭的命运？
+我曾鄙视物质，却反被物质压迫，并在危及物质底线的时刻，放弃过对爱的固守以及尊严；我曾拒绝平庸，但事实上却反被平庸吞噬……</span>
+        <span class="expand">(<a href="javascript:;">展开</a>)</span>
+      </p>
+    </div>
+  </li>
+
+          
+  <li class="comment-item" data-cid="2038032384">
+    <div class="comment">
+      <h3>
+        <span class="comment-vote">
+            <span id="c-2038032384" class="vote-count">0</span>
+              <a id="btn-2038032384" href="" class="j a_show_login" data-cid="2038032384">有用</a>
+
+        </span>
+        <span class="comment-info">
+            <a href="https://www.douban.com/people/119477386/">非</a>
+            <span class="user-stars allstar40 rating" title="推荐"></span>
+            <a class="comment-time" href="/comment/2038032384/?_spm_id=MTE5NDc3Mzg2">2019-11-13 18:24:30</a>
+          <span class="comment-location"></span>
+        </span>
+      </h3>
+      <p class="comment-content">
+      
+        <span class="short">雷神真实</span>
+      </p>
+    </div>
+  </li>
+
+          
+  <li class="comment-item" data-cid="1168790542">
+    <div class="comment">
+      <h3>
+        <span class="comment-vote">
+            <span id="c-1168790542" class="vote-count">0</span>
+              <a id="btn-1168790542" href="" class="j a_show_login" data-cid="1168790542">有用</a>
+
+        </span>
+        <span class="comment-info">
+            <a href="https://www.douban.com/people/zzy.ll/">猪头小丸子</a>
+            <span class="user-stars allstar40 rating" title="推荐"></span>
+            <a class="comment-time" href="/comment/1168790542/?_spm_id=MzExMjM0OQ">2017-03-24 17:31:31</a>
+          <span class="comment-location"></span>
+        </span>
+      </h3>
+      <p class="comment-content">
+      
+        <span class="short">男主挺自私</span>
+      </p>
+    </div>
+  </li>
+
+          
+  <li class="comment-item" data-cid="1317723733">
+    <div class="comment">
+      <h3>
+        <span class="comment-vote">
+            <span id="c-1317723733" class="vote-count">0</span>
+              <a id="btn-1317723733" href="" class="j a_show_login" data-cid="1317723733">有用</a>
+
+        </span>
+        <span class="comment-info">
+            <a href="https://www.douban.com/people/xiuchundao/">破晓之春</a>
+            <span class="user-stars allstar30 rating" title="还行"></span>
+            <a class="comment-time" href="/comment/1317723733/?_spm_id=Njk0MzExOTU">2018-02-04 10:25:28</a>
+          <span class="comment-location"></span>
+        </span>
+      </h3>
+      <p class="comment-content">
+      
+        <span class="short">自以为自己的人生跌宕起伏，独一无二，实际同样的剧情故事在别处同时同刻镜像上演着。希望自己最后的结局好一点吧</span>
+      </p>
+    </div>
+  </li>
+
+          
+  <li class="comment-item" data-cid="4076122900">
+    <div class="comment">
+      <h3>
+        <span class="comment-vote">
+            <span id="c-4076122900" class="vote-count">0</span>
+              <a id="btn-4076122900" href="" class="j a_show_login" data-cid="4076122900">有用</a>
+
+        </span>
+        <span class="comment-info">
+            <a href="https://www.douban.com/people/the5fire/">HuYang</a>
+            <span class="user-stars allstar40 rating" title="推荐"></span>
+            <a class="comment-time" href="/comment/4076122900/?_spm_id=NDgyNDA3NDg">2024-02-01 07:23:16</a>
+          <span class="comment-location">北京</span>
+        </span>
+      </h3>
+      <p class="comment-content">
+      
+        <span class="short">社会一个侧面</span>
+      </p>
+    </div>
+  </li>
+
+      </ul>
+  </div>
+
+        
+
+    </div>
+    <script src="https://asset.doubanio.com/cuphead/vendors/subject-comments/comments-section.849fddfd3ee6.js"></script>
+    <script>
+     (function () {
+            if (window.SUBJECT_COMMENTS_SECTION) {
+                // tab handler
+                SUBJECT_COMMENTS_SECTION.createTabHandler();
+                // expand handler
+                SUBJECT_COMMENTS_SECTION.createExpandHandler({
+                    root: document.getElementById('comment-list-wrapper'),
+                });
+                SUBJECT_COMMENTS_SECTION.createVoteHandler({
+                    api: '/j/comment/:id/vote',
+                    root: document.getElementById('comment-list-wrapper'),
+                    voteSelector: '.vote-comment',
+                    textSelector: '.vote-count',
+                    afterVote: function (elem) {
+                        var parentNode = elem.parentNode;
+                        var successElem = document.createElement('span');
+                        successElem.innerHTML = '已投票';
+                        parentNode.removeChild(elem);
+                        parentNode.appendChild(successElem);
+                    }
+                });
+            }
+        })()
+    </script>
+</div>
+
+
+
+
+    
+
+
+<!-- COLLECTED CSS -->
+
+    <section id="reviews-wrapper" class="reviews mod book-content">
+        <header>
+            
+                <a href="new_review" rel="nofollow" class="create-review redbutt rr "
+                    data-isverify="False"
+                    data-verify-url="https://www.douban.com/accounts/phone/verify?redir=https://book.douban.com/subject/26358781/new_review">
+                    <span>我要写书评</span>
+                </a>
+            <h2>
+                    万物枯荣的书评 · · · · · ·
+
+                    <span class="pl">( <a href="reviews">全部 8 条</a> )</span>
+            </h2>
+        </header>
+
+            
+            <div class="review_filter">
+                                <span class="link"><a href="javascript:;;" class="cur" data-sort="">热门</a></span>
+            </div>
+            <script>
+                var cur_sort = '';
+                $('#reviews-wrapper .review_filter a').on('click', function () {
+                    var sort = $(this).data('sort');
+                    if(sort === cur_sort) return;
+
+                    if(sort === 'follow' && true){
+                        window.location.href = '//www.douban.com/accounts/login?source=movie';
+                        return;
+                    }
+
+                    if($('#reviews-wrapper .review_filter').data('doing')) return;
+                    $('#reviews-wrapper .review_filter').data('doing', true);
+
+                    cur_sort = sort;
+
+                    $('#reviews-wrapper .review_filter a').removeClass('cur');
+                    $(this).addClass('cur');
+
+                    $.getJSON('reviews', { sort: sort }, function(res) {
+                        $('#reviews-wrapper .review-list').remove();
+                        $('#reviews-wrapper [href="reviews?sort=follow"]').parent().remove();
+                        $('#reviews-wrapper .review_filter').after(res.html);
+                        $('#reviews-wrapper .review_filter').data('doing', false);
+                        $('#reviews-wrapper .review_filter').removeData('doing');
+
+                        if (res.count === 0) {
+                            $('#reviews-wrapper .review-list').html('<span class="no-review">你关注的人还没写过长评</span>');
+                        }
+                    });
+                });
+            </script>
+
+
+            
+
+
+
+<link rel="stylesheet" href="https://asset.doubanio.com/cuphead/zerkalo-static/review/list.c9f78.css">
+
+<div class="review-list  ">
+        
+    
+
+            
+    
+    <div data-cid="8774245">
+        <div class="main review-item" id="8774245">
+
+            
+    
+    <header class="main-hd">
+        <a href="https://www.douban.com/people/72213750/" class="avator">
+            <img width="24" height="24" src="https://img3.doubanio.com/icon/u72213750-2.jpg">
+        </a>
+
+        <a href="https://www.douban.com/people/72213750/" class="name">跟着鹏叔游世界</a>
+            <span class="allstar40 main-title-rating" title="推荐"></span>
+
+        <span content="2017-08-25" class="main-meta">2017-08-25 14:40:45</span>
+
+
+
+    </header>
+
+
+            <div class="main-bd">
+
+                <h2><a href="https://book.douban.com/review/8774245/">股市是一个散户悲歌的生态圈|读《万物枯荣》</a></h2>
+
+                <div id="review_8774245_short" class="review-short" data-rid="8774245">
+                    <div class="short-content">
+
+                            推荐指数：★★★  股市年年有，大V各不同。一如股门深似海，从此红尘是路人。关注了一大堆大V，一不小心关注了一个自称雷神的人。这个专职炒股的大V跟其他人相比，甚是不同。   他还是一个作家，或者自称才华盖世没有被发现的作家。  市面上关于炒股的书不少，但以此为背景的...
+
+                        &nbsp;(<a href="javascript:;" id="toggle-8774245-copy" class="unfold" title="展开">展开</a>)
+                    </div>
+                </div>
+
+                <div id="review_8774245_full" class="hidden">
+                    <div id="review_8774245_full_content" class="full-content"></div>
+                </div>
+
+                <div class="action">
+                    <a href="javascript:;" class="action-btn up" data-rid="8774245" title="有用">
+                            1
+                    </a>
+                    <a href="javascript:;" class="action-btn down" data-rid="8774245" title="没用">
+                    </a>
+                    <a href="https://book.douban.com/review/8774245/#comments" class="reply ">1回应</a>
+
+                    <a href="javascript:;;" class="fold hidden" data-rid="8774245">收起</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+            
+    
+    <div data-cid="17677525">
+        <div class="main review-item" id="17677525">
+
+            
+    
+    <header class="main-hd">
+        <a href="https://www.douban.com/people/281869488/" class="avator">
+            <img width="24" height="24" src="https://img3.doubanio.com/icon/u281869488-2.jpg">
+        </a>
+
+        <a href="https://www.douban.com/people/281869488/" class="name">MriyaK</a>
+            <span class="allstar10 main-title-rating" title="很差"></span>
+
+        <span content="2026-06-28" class="main-meta">2026-06-28 20:26:55</span>
+
+
+
+    </header>
+
+
+            <div class="main-bd">
+
+                <h2><a href="https://book.douban.com/review/17677525/">快跑</a></h2>
+
+                <div id="review_17677525_short" class="review-short" data-rid="17677525">
+                    <div class="short-content">
+
+                            真想学习拿ai总结一下炒股有关的经验看看得了，其他完全是浪费生命去看一个自怨自艾的自恋狂自我沉浸的故事大概率还是杜撰的 我很少这么骂一本书但是抱着学习的心态看一个自恋老登在那里大谈恶臭情史真的很不爽，到底是哪个天杀的给我推荐的这本书 本质上就是枪手编撰的成功学...
+
+                        &nbsp;(<a href="javascript:;" id="toggle-17677525-copy" class="unfold" title="展开">展开</a>)
+                    </div>
+                </div>
+
+                <div id="review_17677525_full" class="hidden">
+                    <div id="review_17677525_full_content" class="full-content"></div>
+                </div>
+
+                <div class="action">
+                    <a href="javascript:;" class="action-btn up" data-rid="17677525" title="有用">
+                    </a>
+                    <a href="javascript:;" class="action-btn down" data-rid="17677525" title="没用">
+                    </a>
+                    <a href="https://book.douban.com/review/17677525/#comments" class="reply ">0回应</a>
+
+                    <a href="javascript:;;" class="fold hidden" data-rid="17677525">收起</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+            
+    
+    <div data-cid="17401236">
+        <div class="main review-item" id="17401236">
+
+            
+    
+    <header class="main-hd">
+        <a href="https://www.douban.com/people/focux/" class="avator">
+            <img width="24" height="24" src="https://img3.doubanio.com/icon/u191111643-2.jpg">
+        </a>
+
+        <a href="https://www.douban.com/people/focux/" class="name">不疾不徐</a>
+            <span class="allstar50 main-title-rating" title="力荐"></span>
+
+        <span content="2026-01-17" class="main-meta">2026-01-17 23:32:48</span>
+
+
+
+    </header>
+
+
+            <div class="main-bd">
+
+                <h2><a href="https://book.douban.com/review/17401236/">思念如春草，春风吹又生。</a></h2>
+
+                <div id="review_17401236_short" class="review-short" data-rid="17401236">
+                    <div class="short-content">
+
+                            思念如春草，春风吹又生。真实，深刻。是老雷的自传。 看完了，还想找他别的书看看。 一代人有一代人的传奇。但是都很相似。 作者描述的那个时空，我还在校园，脑子里没有一丁点的炒股的想法。 很不幸没有参与，很幸运没有参与。 作者2014年送外卖，现在过去12年了，资金应该也...
+
+                        &nbsp;(<a href="javascript:;" id="toggle-17401236-copy" class="unfold" title="展开">展开</a>)
+                    </div>
+                </div>
+
+                <div id="review_17401236_full" class="hidden">
+                    <div id="review_17401236_full_content" class="full-content"></div>
+                </div>
+
+                <div class="action">
+                    <a href="javascript:;" class="action-btn up" data-rid="17401236" title="有用">
+                    </a>
+                    <a href="javascript:;" class="action-btn down" data-rid="17401236" title="没用">
+                    </a>
+                    <a href="https://book.douban.com/review/17401236/#comments" class="reply ">0回应</a>
+
+                    <a href="javascript:;;" class="fold hidden" data-rid="17401236">收起</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+            
+    
+    <div data-cid="14297612">
+        <div class="main review-item" id="14297612">
+
+            
+    
+    <header class="main-hd">
+        <a href="https://www.douban.com/people/147363802/" class="avator">
+            <img width="24" height="24" src="https://img2.doubanio.com/icon/u147363802-1.jpg">
+        </a>
+
+        <a href="https://www.douban.com/people/147363802/" class="name">不枉此生不负今</a>
+
+        <span content="2022-03-25" class="main-meta">2022-03-25 12:38:56</span>
+
+
+
+    </header>
+
+
+            <div class="main-bd">
+
+                <h2><a href="https://book.douban.com/review/14297612/">趋炎附势才是真理</a></h2>
+
+                <div id="review_14297612_short" class="review-short" data-rid="14297612">
+                    <div class="short-content">
+
+                            所谓“市场永远是对的”，说起来好听，但本质上其实就是放弃自我的原则，股市以最为冷酷的功利性，在随时贯彻着“趋炎附势”四个字。 只不过，一旦置身股市，“顺势”亦即“趋炎附势”似乎成为理所当然的前提，甚至连质疑都无必要，股市，其实真的比任何其他地方，更势利，也更...
+
+                        &nbsp;(<a href="javascript:;" id="toggle-14297612-copy" class="unfold" title="展开">展开</a>)
+                    </div>
+                </div>
+
+                <div id="review_14297612_full" class="hidden">
+                    <div id="review_14297612_full_content" class="full-content"></div>
+                </div>
+
+                <div class="action">
+                    <a href="javascript:;" class="action-btn up" data-rid="14297612" title="有用">
+                    </a>
+                    <a href="javascript:;" class="action-btn down" data-rid="14297612" title="没用">
+                    </a>
+                    <a href="https://book.douban.com/review/14297612/#comments" class="reply ">1回应</a>
+
+                    <a href="javascript:;;" class="fold hidden" data-rid="14297612">收起</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+            
+    
+    <div data-cid="8592037">
+        <div class="main review-item" id="8592037">
+
+            
+    
+    <header class="main-hd">
+        <a href="https://www.douban.com/people/149943409/" class="avator">
+            <img width="24" height="24" src="https://img3.doubanio.com/icon/user_normal.jpg">
+        </a>
+
+        <a href="https://www.douban.com/people/149943409/" class="name">dddsddd</a>
+            <span class="allstar40 main-title-rating" title="推荐"></span>
+
+        <span content="2017-06-09" class="main-meta">2017-06-09 21:44:44</span>
+
+
+
+    </header>
+
+
+            <div class="main-bd">
+
+                <h2><a href="https://book.douban.com/review/8592037/">有共鸣</a></h2>
+
+                <div id="review_8592037_short" class="review-short" data-rid="8592037">
+                    <div class="short-content">
+
+                            有关股票的那部分，更多的是单纯理念上的分享，貌似无用，实际非常宏观；真正吸引我的是男主在体制内时的那种心理状态，我也曾经经历过。觉得体制内这不好、那不好；其实，有多少人像雷立刚大一时的辅导员那样，觉得在大学当辅导员没有前途，或者说，厌恶、不适应、看不上那样...
+
+                        &nbsp;(<a href="javascript:;" id="toggle-8592037-copy" class="unfold" title="展开">展开</a>)
+                    </div>
+                </div>
+
+                <div id="review_8592037_full" class="hidden">
+                    <div id="review_8592037_full_content" class="full-content"></div>
+                </div>
+
+                <div class="action">
+                    <a href="javascript:;" class="action-btn up" data-rid="8592037" title="有用">
+                    </a>
+                    <a href="javascript:;" class="action-btn down" data-rid="8592037" title="没用">
+                    </a>
+                    <a href="https://book.douban.com/review/8592037/#comments" class="reply ">0回应</a>
+
+                    <a href="javascript:;;" class="fold hidden" data-rid="8592037">收起</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+            
+    
+    <div data-cid="7671209">
+        <div class="main review-item" id="7671209">
+
+            
+    
+    <header class="main-hd">
+        <a href="https://www.douban.com/people/66164663/" class="avator">
+            <img width="24" height="24" src="https://img3.doubanio.com/icon/u66164663-2.jpg">
+        </a>
+
+        <a href="https://www.douban.com/people/66164663/" class="name">E-cent</a>
+            <span class="allstar40 main-title-rating" title="推荐"></span>
+
+        <span content="2015-11-25" class="main-meta">2015-11-25 18:44:20</span>
+
+
+
+    </header>
+
+
+            <div class="main-bd">
+
+                <h2><a href="https://book.douban.com/review/7671209/">因果循环</a></h2>
+
+                <div id="review_7671209_short" class="review-short" data-rid="7671209">
+                    <div class="short-content">
+
+                            时光流转，万物枯荣，因果循环，在劫难逃。 股市的知识就不说了，非常佩服作者，小弟还需要慢慢感悟。 小说的最后非常悲惨，犹豫了很久才有勇气看完最后三页，看完了也是非常悲伤。平静下来之后觉得就算这个是小说，是故事，作者的人格好像有点缺陷（就事论事，没有别的意思）...
+
+                        &nbsp;(<a href="javascript:;" id="toggle-7671209-copy" class="unfold" title="展开">展开</a>)
+                    </div>
+                </div>
+
+                <div id="review_7671209_full" class="hidden">
+                    <div id="review_7671209_full_content" class="full-content"></div>
+                </div>
+
+                <div class="action">
+                    <a href="javascript:;" class="action-btn up" data-rid="7671209" title="有用">
+                            1
+                    </a>
+                    <a href="javascript:;" class="action-btn down" data-rid="7671209" title="没用">
+                            1
+                    </a>
+                    <a href="https://book.douban.com/review/7671209/#comments" class="reply ">0回应</a>
+
+                    <a href="javascript:;;" class="fold hidden" data-rid="7671209">收起</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+            
+    
+    <div data-cid="7574296">
+        <div class="main review-item" id="7574296">
+
+            
+    
+    <header class="main-hd">
+        <a href="https://www.douban.com/people/1067064/" class="avator">
+            <img width="24" height="24" src="https://img3.doubanio.com/icon/u1067064-3.jpg">
+        </a>
+
+        <a href="https://www.douban.com/people/1067064/" class="name">henry</a>
+            <span class="allstar30 main-title-rating" title="还行"></span>
+
+        <span content="2015-08-19" class="main-meta">2015-08-19 10:35:01</span>
+
+
+
+    </header>
+
+
+            <div class="main-bd">
+
+                <h2><a href="https://book.douban.com/review/7574296/">还可以</a></h2>
+
+                <div id="review_7574296_short" class="review-short" data-rid="7574296">
+                    <div class="short-content">
+
+                            故事单薄了点，大部分是作者本色演出。  不过一些兼对股市的感慨不错，可以作为股市的心理学辅助书籍    豆瓣居然说我太短了。。。   豆瓣居然说我太短了。。。  豆瓣居然说我太短了。。。
+
+                        &nbsp;(<a href="javascript:;" id="toggle-7574296-copy" class="unfold" title="展开">展开</a>)
+                    </div>
+                </div>
+
+                <div id="review_7574296_full" class="hidden">
+                    <div id="review_7574296_full_content" class="full-content"></div>
+                </div>
+
+                <div class="action">
+                    <a href="javascript:;" class="action-btn up" data-rid="7574296" title="有用">
+                    </a>
+                    <a href="javascript:;" class="action-btn down" data-rid="7574296" title="没用">
+                    </a>
+                    <a href="https://book.douban.com/review/7574296/#comments" class="reply ">2回应</a>
+
+                    <a href="javascript:;;" class="fold hidden" data-rid="7574296">收起</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+            
+    
+    <div data-cid="7488228">
+        <div class="main review-item" id="7488228">
+
+            
+    
+    <header class="main-hd">
+        <a href="https://www.douban.com/people/121846550/" class="avator">
+            <img width="24" height="24" src="https://img2.doubanio.com/icon/u121846550-1.jpg">
+        </a>
+
+        <a href="https://www.douban.com/people/121846550/" class="name">上凌云</a>
+            <span class="allstar10 main-title-rating" title="很差"></span>
+
+        <span content="2015-06-02" class="main-meta">2015-06-02 16:38:18</span>
+
+
+
+    </header>
+
+
+            <div class="main-bd">
+
+                <h2><a href="https://book.douban.com/review/7488228/">很垃圾的书</a></h2>
+
+                <div id="review_7488228_short" class="review-short" data-rid="7488228">
+                    <div class="short-content">
+
+                            倒着看的，看了一半就看不下去了，刚开始小弟弟还有点反应，后面就索然无味了 谁要，免费赠送，留个地址就行 倒着看的，看了一半就看不下去了，刚开始小弟弟还有点反应，后面就索然无味了 谁要，免费赠送，留个地址就行
+
+                        &nbsp;(<a href="javascript:;" id="toggle-7488228-copy" class="unfold" title="展开">展开</a>)
+                    </div>
+                </div>
+
+                <div id="review_7488228_full" class="hidden">
+                    <div id="review_7488228_full_content" class="full-content"></div>
+                </div>
+
+                <div class="action">
+                    <a href="javascript:;" class="action-btn up" data-rid="7488228" title="有用">
+                    </a>
+                    <a href="javascript:;" class="action-btn down" data-rid="7488228" title="没用">
+                    </a>
+                    <a href="https://book.douban.com/review/7488228/#comments" class="reply ">0回应</a>
+
+                    <a href="javascript:;;" class="fold hidden" data-rid="7488228">收起</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- COLLECTED JS -->
+    <!-- COLLECTED CSS -->
+</div>
+
+    <script src="https://asset.doubanio.com/cuphead/zerkalo-static/review/list.9dc49.js"></script>
+    <script src="https://img3.doubanio.com/f/vendors/f25ae221544f39046484a823776f3aa01769ee10/js/ui/dialog.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+                <p class="pl">
+                    &gt;
+                        <a href="reviews">
+                            更多书评
+                                8篇
+                        </a>
+                </p>
+    </section>
+<!-- COLLECTED JS -->
+
+  
+<div class="annotation">
+</div>
+
+<script>
+  $('document').ready(function () {
+    $.get(`/subject/26358781/annotation_html`, function (r) {
+      $('.annotation').html(r.html);
+    });
+  });
+</script>
+
+  
+    
+
+
+
+
+
+<div id="db-discussion-section" class="indent ugc-mod">
+
+
+    
+  
+
+  <h2>
+    <span>论坛</span>
+      &nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;
+
+  </h2>
+
+
+
+        <span>
+            <a class="redbutt rr j a_show_login" href="https://www.douban.com/register?reason=discuss">
+              <span>在这本书的论坛里发言</span>
+            </a>
+        </span>
+
+
+</div>
+
+
+
+
+</div>
+
+  
+</div>
+      <div class="aside">
+        
+  
+  
+
+
+
+
+
+
+  <div id="dale_book_subject_top_right"></div>
+
+  
+
+
+
+
+
+  <link rel="stylesheet" href="https://asset.doubanio.com/cuphead/book-static/cart/presale.3f3fa.css">
+  <link rel="stylesheet" href="https://asset.doubanio.com/cuphead/book-static/cart/buyinfo.1e186.css">
+
+  <div class="gray_ad buyinfo" id="buyinfo">
+      
+  <div class="add2cartContainer no-border">
+    
+  <span class="add2cartWidget ll">
+      <a class="j  add2cart a_show_login" href="https://www.douban.com/accounts/passport/login?source=book" rel="nofollow">
+        <span>+ 加入购书单</span></a>
+  </span>
+  
+
+  </div>
+
+  </div>
+
+<script>
+  $(document).ready(function() {
+    $('.impression_track_mod_buyinfo').each(function(i, item) {
+      if (item) {
+        var itmbUrl = $(item)[0]['dataset']['track']
+        reportTrack(itmbUrl)
+      }
+    })
+  })
+
+  function track(url) {
+    reportTrack(url)
+  }
+
+  function reportTrack(url) {
+    if (!url) { return false }
+    $.ajax({ url: url, dataType: 'text/html' })
+  }
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+      
+
+<link rel="stylesheet" href="https://asset.doubanio.com/cuphead/book-static/other/online-partner.6781e.css">
+
+
+
+  
+    
+
+
+
+
+
+
+  
+
+<link rel="stylesheet" href="https://asset.doubanio.com/cuphead/book-static/subject/works.4fdcb.css">
+
+
+
+  
+
+
+
+
+
+
+  
+    
+
+
+
+  
+  
+
+  <h2>
+    <span>以下书单推荐</span>
+      &nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;
+      <span class="pl">&nbsp;(
+          <a href="https://book.douban.com/subject/26358781/doulists">全部</a>
+        ) </span>
+
+  </h2>
+
+
+  <div id="db-doulist-section" class="indent">
+    <ul class="bs">
+          
+            <li><a href="https://www.douban.com/doulist/1995225/" target="_blank">中国股市特色</a>
+                <span class="pl">(行之)</span>
+            </li>
+          
+            <li><a href="https://www.douban.com/doulist/161654562/" target="_blank">书单｜金融与投资</a>
+                <span class="pl">(满佳乐)</span>
+            </li>
+          
+            <li><a href="https://www.douban.com/doulist/121976705/" target="_blank">已泛读金融书籍</a>
+                <span class="pl">(uuyue)</span>
+            </li>
+          
+            <li><a href="https://www.douban.com/doulist/46207055/" target="_blank">股票</a>
+                <span class="pl">(雄)</span>
+            </li>
+          
+            <li><a href="https://www.douban.com/doulist/45750774/" target="_blank">雷立刚作品</a>
+                <span class="pl">(薄冰)</span>
+            </li>
+    </ul>
+  </div>
+
+  <div id="dale_book_subject_middle_mini"></div>
+  
+    
+
+
+
+
+
+  
+  
+
+  <h2>
+    <span>谁读这本书?</span>
+      &nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;
+
+  </h2>
+
+
+<div id="collector">
+  
+
+<div>
+    
+    <div class="ll"><a href="https://www.douban.com/people/47524324/"><img src="https://img3.doubanio.com/icon/u47524324-2.jpg" alt="兽革拉帝" /></a></div>
+    <div style="padding-left:60px"><a href="https://www.douban.com/people/47524324/">兽革拉帝</a><br/>
+      <div class="pl ll">          11月10日          想读      </div>
+
+      <br/>
+
+    </div>
+    <div class="clear"></div><br/>
+    <div class="ul" style="margin-bottom:12px;"></div>
+</div>
+<div>
+    
+    <div class="ll"><a href="https://www.douban.com/people/40166548/"><img src="https://img9.doubanio.com/icon/u40166548-5.jpg" alt="花生很奔放" /></a></div>
+    <div style="padding-left:60px"><a href="https://www.douban.com/people/40166548/">花生很奔放</a><br/>
+      <div class="pl ll">          11月1日          读过      </div>
+
+        <span class="allstar40" title="推荐"></span>
+      <br/>
+
+    </div>
+    <div class="clear"></div><br/>
+    <div class="ul" style="margin-bottom:12px;"></div>
+</div>
+<div>
+    
+    <div class="ll"><a href="https://www.douban.com/people/195184352/"><img src="https://img3.doubanio.com/icon/u195184352-3.jpg" alt="刘禹锡" /></a></div>
+    <div style="padding-left:60px"><a href="https://www.douban.com/people/195184352/">刘禹锡</a><br/>
+      <div class="pl ll">          9月23日          读过      </div>
+
+        <span class="allstar40" title="推荐"></span>
+      <br/>
+
+    </div>
+    <div class="clear"></div><br/>
+    <div class="ul" style="margin-bottom:12px;"></div>
+</div>
+<div>
+    
+    <div class="ll"><a href="https://www.douban.com/people/81931296/"><img src="https://img3.doubanio.com/icon/u81931296-2.jpg" alt="红豆骑士" /></a></div>
+    <div style="padding-left:60px"><a href="https://www.douban.com/people/81931296/">红豆骑士</a><br/>
+      <div class="pl ll">          9月12日          想读      </div>
+
+      <br/>
+
+    </div>
+    <div class="clear"></div><br/>
+    <div class="ul" style="margin-bottom:12px;"></div>
+</div>
+
+
+      <p class="pl">&gt; <a href="https://book.douban.com/subject/26358781/comments?status=N">26人在读</a></p>
+      <p class="pl">&gt; <a href="https://book.douban.com/subject/26358781/comments?status=P">183人读过</a></p>
+      <p class="pl">&gt; <a href="https://book.douban.com/subject/26358781/comments?status=F">340人想读</a></p>
+
+</div>
+
+
+
+
+
+  
+<!-- douban ad begin -->
+<div id="dale_book_subject_middle_right"></div>
+<script type="text/javascript">
+    (function (global) {
+        if (!document.getElementsByClassName) {
+            document.getElementsByClassName = function(className) {
+                return this.querySelectorAll('.' + className);
+            };
+            Element.prototype.getElementsByClassName = document.getElementsByClassName;
+        }
+        var articles = global.document.getElementsByClassName('article'),
+            asides = global.document.getElementsByClassName('aside');
+
+        if (articles.length > 0 && asides.length > 0 && articles[0].offsetHeight >= asides[0].offsetHeight) {
+            (global.DoubanAdSlots = global.DoubanAdSlots || []).push('dale_book_subject_middle_right');
+        }
+    })(this);
+</script>
+<!-- douban ad end -->
+
+  
+    
+
+
+
+
+
+
+<h2>
+  
+  
+
+  <h2>
+    <span>二手市场</span>
+      &nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;&nbsp;&middot;
+
+  </h2>
+
+
+</h2>
+<div class="indent">
+  <ul class="bs">
+  <li>
+      <a href="https://book.douban.com/subject/26358781/offers">2本二手书欲转让</a>
+        <span>
+          (1.00
+              至 2.00元)
+        </span>
+    </li>
+    <li>
+        <a class="rr j a_show_login" href="https://www.douban.com/register?reason=secondhand-offer&amp;cat=book"><span>在豆瓣转让</span></a>
+
+      有340人想读，手里有一本闲着?
+    </li>
+  </ul>
+</div>
+
+  
+<p class="pl">订阅关于万物枯荣的评论: <br/><span class="feed">
+    <a href="https://book.douban.com/feed/subject/26358781/reviews"> feed: rss 2.0</a></span></p>
+
+
+      </div>
+      <div class="extra">
+        
+  
+<!-- douban ad begin -->
+<div id="dale_book_subject_bottom_super_banner"></div>
+<script type="text/javascript">
+    (function (global) {
+        var body = global.document.body,
+            html = global.document.documentElement;
+
+        var height = Math.max(body.scrollHeight, body.offsetHeight, html.clientHeight, html.scrollHeight, html.offsetHeight);
+        if (height >= 2000) {
+            (global.DoubanAdSlots = global.DoubanAdSlots || []).push('dale_book_subject_bottom_super_banner');
+        }
+    })(this);
+</script>
+<!-- douban ad end -->
+
+
+      </div>
+    </div>
+  </div>
+
+        
+<div id="footer">
+
+<span id="icp" class="fleft gray-link">
+    &copy; 2005－2026 douban.com, all rights reserved 北京豆网科技有限公司
+</span>
+
+<a href="https://www.douban.com/hnypt/variformcyst.py" style="display: none;"></a>
+
+<span class="fright">
+    <a href="https://www.douban.com/about">关于豆瓣</a>
+    · <a href="https://www.douban.com/jobs">在豆瓣工作</a>
+    · <a href="https://www.douban.com/about?topic=contactus">联系我们</a>
+    · <a href="https://www.douban.com/about/legal">法律声明</a>
+    
+    · <a href="https://help.douban.com/?app=book" target="_blank">帮助中心</a>
+    · <a href="https://book.douban.com/library_invitation">图书馆合作</a>
+    · <a href="https://www.douban.com/doubanapp/">移动应用</a>
+</span>
+
+</div>
+
+    </div>
+      
+
+    <script type="text/javascript">
+    $(function(){
+      $('.add2cartWidget').each(function() {
+        var add2CartBtn = $(this).find('.add2cart');
+        var inCartHint = $(this).find('.book-in-cart');
+        var deleteBtn = inCartHint.find('.delete-cart-item');
+
+        deleteBtn.click(function(e) {
+          e.preventDefault();
+          $.post_withck('/cart', {remove: this.rel}, function() {
+            add2CartBtn.show();
+            inCartHint.hide();
+          });
+        });
+      });
+    });
+  </script>
+    <!-- mako -->
+    
+  
+
+
+
+
+
+
+
+
+<script type="text/javascript">
+    (function (global) {
+        var newNode = global.document.createElement('script'),
+            existingNode = global.document.getElementsByTagName('script')[0],
+            adSource = '//erebor.douban.com/',
+            userId = '',
+            browserId = '4mIgrsQglps',
+            criteria = '7:股票|7:雷立刚|7:投资|7:金融小说|7:文学|7:金融|7:财务|7:投资，股票。|7:股民|7:交易|3:/subject/26358781/',
+            preview = '',
+            debug = false,
+            adSlots = ['dale_book_subject_top_right', 'dale_book_subject_middle_mini'];
+
+        global.DoubanAdRequest = {src: adSource, uid: userId, bid: browserId, crtr: criteria, prv: preview, debug: debug};
+        global.DoubanAdSlots = (global.DoubanAdSlots || []).concat(adSlots);
+
+        newNode.setAttribute('type', 'text/javascript');
+        newNode.setAttribute('src', 'https://asset.doubanio.com/ghRUN1bHFBdC9kYWUvc3RhdGljbmcvZi9hZGpzLzY1OWViYjU1MzEyNWFiOGE4MjhlNDY5ZGJmMzM3ZDNjOWQwY2M0NjAvYWQucmVsZWFzZS5qcw');
+        newNode.setAttribute('async', true);
+        existingNode.parentNode.insertBefore(newNode, existingNode);
+    })(this);
+</script>
+
+
+
+    
+  
+
+<script type="text/javascript">
+  var _paq = _paq || [];
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var p=(('https:' == document.location.protocol) ? 'https' : 'http'), u=p+'://fundin.douban.com/';
+    _paq.push(['setTrackerUrl', u+'piwik']);
+    _paq.push(['setSiteId', '100001']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.type='text/javascript';
+    g.defer=true;
+    g.async=true;
+    g.src=p+'://s.doubanio.com/dae/fundin/piwik.js';
+    s.parentNode.insertBefore(g,s);
+  })();
+</script>
+
+<script type="text/javascript">
+var setMethodWithNs = function(namespace) {
+  var ns = namespace ? namespace + '.' : ''
+    , fn = function(string) {
+        if(!ns) {return string}
+        return ns + string
+      }
+  return fn
+}
+
+var gaWithNamespace = function(fn, namespace) {
+  var method = setMethodWithNs(namespace)
+  fn.call(this, method)
+}
+
+var _gaq = _gaq || []
+  , accounts = [
+      { id: 'UA-7019765-1', namespace: 'douban' }
+    , { id: 'UA-7019765-16', namespace: '' }
+    ]
+  , gaInit = function(account) {
+      gaWithNamespace(function(method) {
+        gaInitFn.call(this, method, account)
+      }, account.namespace)
+    }
+  , gaInitFn = function(method, account) {
+      _gaq.push([method('_setAccount'), account.id])
+
+      
+  _gaq.push([method('_addOrganic'), 'google', 'q'])
+  _gaq.push([method('_addOrganic'), 'baidu', 'wd'])
+  _gaq.push([method('_addOrganic'), 'soso', 'w'])
+  _gaq.push([method('_addOrganic'), 'youdao', 'q'])
+  _gaq.push([method('_addOrganic'), 'so.360.cn', 'q'])
+  _gaq.push([method('_addOrganic'), 'sogou', 'query'])
+  if (account.namespace) {
+    _gaq.push([method('_addIgnoredOrganic'), '豆瓣'])
+    _gaq.push([method('_addIgnoredOrganic'), 'douban'])
+    _gaq.push([method('_addIgnoredOrganic'), '豆瓣网'])
+    _gaq.push([method('_addIgnoredOrganic'), 'www.douban.com'])
+  }
+
+      if (account.namespace === 'douban') {
+        _gaq.push([method('_setDomainName'), '.douban.com'])
+      }
+
+        _gaq.push([method('_setCustomVar'), 1, 'responsive_view_mode', 'desktop', 3])
+
+        _gaq.push([method('_setCustomVar'), 2, 'login_status', '0', 2]);
+
+      _gaq.push([method('_trackPageview')])
+    }
+
+for(var i = 0, l = accounts.length; i < l; i++) {
+  var account = accounts[i]
+  gaInit(account)
+}
+
+
+;(function() {
+    var ga = document.createElement('script');
+    ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+    ga.setAttribute('async', 'true');
+    document.documentElement.firstChild.appendChild(ga);
+})()
+</script>
+
+
+
+
+
+
+
+
+    <!-- dae-web-book--default-77b959988c-f5sx2-->
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

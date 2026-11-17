@@ -1,0 +1,154 @@
+{
+  "method": "local photographic texture compositing",
+  "styles": [
+    {
+      "id": "01",
+      "name": "深胡桃木",
+      "file": "01-walnut",
+      "texture": "dark_wood",
+      "tint": [
+        96,
+        59,
+        37
+      ],
+      "contrast": 0.68,
+      "type": "classic",
+      "wall": [
+        230,
+        226,
+        216
+      ],
+      "back": 0.65,
+      "thickness": 0.041,
+      "final_image": "renders/01-walnut-v2.png"
+    },
+    {
+      "id": "02",
+      "name": "浅橡木",
+      "file": "02-oak",
+      "texture": "white_oak_veneer",
+      "tint": [
+        196,
+        173,
+        135
+      ],
+      "contrast": 0.48,
+      "type": "oak",
+      "wall": [
+        239,
+        238,
+        232
+      ],
+      "back": 0.91,
+      "thickness": 0.027,
+      "final_image": "renders/02-oak-v2.png"
+    },
+    {
+      "id": "03",
+      "name": "复古旧木",
+      "file": "03-aged-wood",
+      "texture": "dark_wood",
+      "tint": [
+        136,
+        96,
+        63
+      ],
+      "contrast": 0.95,
+      "type": "aged",
+      "wall": [
+        208,
+        203,
+        191
+      ],
+      "back": 0.7,
+      "thickness": 0.037,
+      "final_image": "renders/03-aged-wood-v2.png"
+    },
+    {
+      "id": "04",
+      "name": "黑钢配木板",
+      "file": "04-steel-wood",
+      "texture": "smoked_walnut_veneer",
+      "tint": [
+        132,
+        101,
+        69
+      ],
+      "contrast": 0.65,
+      "type": "steel",
+      "wall": [
+        218,
+        219,
+        215
+      ],
+      "back": 0.92,
+      "thickness": 0.025,
+      "final_image": "renders/04-steel-wood-v2.png"
+    },
+    {
+      "id": "05",
+      "name": "米白漆木柜",
+      "file": "05-painted-wood",
+      "texture": "white_oak_veneer",
+      "tint": [
+        234,
+        229,
+        213
+      ],
+      "contrast": 0.08,
+      "type": "paint",
+      "wall": [
+        220,
+        217,
+        208
+      ],
+      "back": 0.94,
+      "thickness": 0.035,
+      "final_image": "renders/05-painted-wood-v2.png"
+    }
+  ],
+  "front_cover_ids": [
+    3,
+    5,
+    4,
+    6,
+    14,
+    15,
+    9,
+    8,
+    13,
+    18,
+    19,
+    24,
+    28,
+    29,
+    30,
+    32,
+    38,
+    39
+  ],
+  "simulated_spine_ids": [
+    1,
+    2,
+    7,
+    10,
+    11,
+    12,
+    16,
+    20,
+    22,
+    25,
+    26,
+    27,
+    31,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "image_size": [
+    1800,
+    1400
+  ]
+}

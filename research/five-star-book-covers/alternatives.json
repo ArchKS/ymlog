@@ -1,0 +1,110 @@
+[
+  {
+    "id": 2,
+    "index": 1,
+    "source_url": "https://product.dangdang.com/29920177.html",
+    "image_url": "https://img3m7.ddimg.cn/1/16/29920177-1_u_1752567059.jpg",
+    "local_file": "/Users/zendu/Desktop/ymlog/research/five-star-book-covers/alternatives/02-dangdang-1.jpg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "id": 2,
+    "index": 2,
+    "source_url": "https://product.dangdang.com/29920177.html",
+    "image_url": "https://img3m7.ddimg.cn/1/16/29920177-2_u_1752567059.jpg",
+    "local_file": "/Users/zendu/Desktop/ymlog/research/five-star-book-covers/alternatives/02-dangdang-2.jpg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "id": 2,
+    "index": 3,
+    "source_url": "https://product.dangdang.com/29920177.html",
+    "image_url": "https://img3m7.ddimg.cn/1/16/29920177-3_u_1752567059.jpg",
+    "local_file": "/Users/zendu/Desktop/ymlog/research/five-star-book-covers/alternatives/02-dangdang-3.jpg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "id": 2,
+    "index": 4,
+    "source_url": "https://product.dangdang.com/29920177.html",
+    "image_url": "https://img3m7.ddimg.cn/1/16/29920177-4_u_1752567059.jpg",
+    "local_file": "/Users/zendu/Desktop/ymlog/research/five-star-book-covers/alternatives/02-dangdang-4.jpg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "id": 11,
+    "index": 1,
+    "source_url": "https://product.dangdang.com/29920826.html",
+    "image_url": "https://img3m6.ddimg.cn/56/36/29920826-1_u_1758773333.jpg",
+    "local_file": "/Users/zendu/Desktop/ymlog/research/five-star-book-covers/alternatives/11-dangdang-1.jpg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "id": 11,
+    "index": 2,
+    "source_url": "https://product.dangdang.com/29920826.html",
+    "image_url": "https://img3m6.ddimg.cn/56/36/29920826-2_u_1758773333.jpg",
+    "local_file": "/Users/zendu/Desktop/ymlog/research/five-star-book-covers/alternatives/11-dangdang-2.jpg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "id": 11,
+    "index": 3,
+    "source_url": "https://product.dangdang.com/29920826.html",
+    "image_url": "https://img3m6.ddimg.cn/56/36/29920826-3_u_1758773334.jpg",
+    "local_file": "/Users/zendu/Desktop/ymlog/research/five-star-book-covers/alternatives/11-dangdang-3.jpg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "id": 11,
+    "index": 4,
+    "source_url": "https://product.dangdang.com/29920826.html",
+    "image_url": "https://img3m6.ddimg.cn/56/36/29920826-4_u_1758773334.jpg",
+    "local_file": "/Users/zendu/Desktop/ymlog/research/five-star-book-covers/alternatives/11-dangdang-4.jpg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "id": 12,
+    "index": 1,
+    "source_url": "https://product.dangdang.com/12407153416.html",
+    "image_url": "https://img3m6.ddimg.cn/97/26/12407153416-1_u_1775730812.jpg",
+    "local_file": "/Users/zendu/Desktop/ymlog/research/five-star-book-covers/alternatives/12-dangdang-1.jpg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "id": 20,
+    "index": 1,
+    "source_url": "https://product.dangdang.com/12436076796.html",
+    "image_url": "https://img3m6.ddimg.cn/33/25/12436076796-1_u_1782812804.jpg",
+    "local_file": "/Users/zendu/Desktop/ymlog/research/five-star-book-covers/alternatives/20-dangdang-1.jpg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "id": 20,
+    "index": 2,
+    "source_url": "https://product.dangdang.com/12436076796.html",
+    "image_url": "https://img3m6.ddimg.cn/33/25/12436076796-2_u_1782812804.jpg",
+    "local_file": "/Users/zendu/Desktop/ymlog/research/five-star-book-covers/alternatives/20-dangdang-2.jpg",
+    "width": 800,
+    "height": 800
+  },
+  {
+    "id": 37,
+    "index": 1,
+    "source_url": "https://product.dangdang.com/11973092016.html",
+    "image_url": "https://img3m6.ddimg.cn/39/19/11973092016-1_u_1769343525.jpg",
+    "local_file": "/Users/zendu/Desktop/ymlog/research/five-star-book-covers/alternatives/37-dangdang-1.jpg",
+    "width": 800,
+    "height": 800
+  }
+]

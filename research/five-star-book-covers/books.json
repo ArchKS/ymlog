@@ -1,0 +1,314 @@
+[
+  {
+    "id": 1,
+    "year": "2026",
+    "author": "托克维尔",
+    "read_title": "《论美国的民主》",
+    "title": "论美国的民主",
+    "kind": "book"
+  },
+  {
+    "id": 2,
+    "year": "2026",
+    "author": "墨子连山",
+    "read_title": "《善战》",
+    "title": "善战",
+    "kind": "book"
+  },
+  {
+    "id": 3,
+    "year": "2026",
+    "author": "悉达多·穆克吉",
+    "read_title": "《癌症传》",
+    "title": "癌症传",
+    "kind": "book"
+  },
+  {
+    "id": 4,
+    "year": "2025",
+    "author": "茨威格",
+    "read_title": "《昨日的世界：一个欧洲人的回忆》",
+    "title": "昨日的世界：一个欧洲人的回忆",
+    "kind": "book"
+  },
+  {
+    "id": 5,
+    "year": "2025",
+    "author": "安妮·埃尔诺",
+    "read_title": "《简单的激情》",
+    "title": "简单的激情",
+    "kind": "book"
+  },
+  {
+    "id": 6,
+    "year": "2025",
+    "author": "王沪宁",
+    "read_title": "《美国反对美国》",
+    "title": "美国反对美国",
+    "kind": "book"
+  },
+  {
+    "id": 7,
+    "year": "2025",
+    "author": "Eckhart Tolle",
+    "read_title": "《当下的力量》",
+    "title": "当下的力量",
+    "kind": "book"
+  },
+  {
+    "id": 8,
+    "year": "2025",
+    "author": "Bodden",
+    "read_title": "《以日为鉴》",
+    "title": "以日为鉴",
+    "kind": "book"
+  },
+  {
+    "id": 9,
+    "year": "2025",
+    "author": "单伟建",
+    "read_title": "《走出戈壁》",
+    "title": "走出戈壁",
+    "kind": "book"
+  },
+  {
+    "id": 10,
+    "year": "2025",
+    "author": "青泽",
+    "read_title": "《澄明之境》",
+    "title": "澄明之境",
+    "kind": "book"
+  },
+  {
+    "id": 11,
+    "year": "2025",
+    "author": "姜振宇",
+    "read_title": "《识人九段》",
+    "title": "识人九段",
+    "kind": "book"
+  },
+  {
+    "id": 12,
+    "year": "2025",
+    "author": "罗杰·洛温斯坦",
+    "read_title": "《一个美国资本家的成长：沃伦巴菲特传》",
+    "title": "一个美国资本家的成长：沃伦巴菲特传",
+    "kind": "book"
+  },
+  {
+    "id": 13,
+    "year": "2024",
+    "author": "王东岳",
+    "read_title": "《知鱼之乐》",
+    "title": "知鱼之乐",
+    "kind": "book"
+  },
+  {
+    "id": 14,
+    "year": "2024",
+    "author": "Daniel Kahneman",
+    "read_title": "《思考，快与慢》",
+    "title": "思考，快与慢",
+    "kind": "book"
+  },
+  {
+    "id": 15,
+    "year": "2024",
+    "author": "刘瑜",
+    "read_title": "《可能性的艺术：比较政治学30讲》",
+    "title": "可能性的艺术：比较政治学30讲",
+    "kind": "book"
+  },
+  {
+    "id": 16,
+    "year": "2024",
+    "author": "一行禅师",
+    "read_title": "《活在此时此刻》",
+    "title": "活在此时此刻",
+    "kind": "book"
+  },
+  {
+    "id": 17,
+    "year": "2024",
+    "author": "枫落白衣",
+    "read_title": "《中国史话'》[⏯](https://m.ximalaya.com/album/45156985)",
+    "title": "中国史话",
+    "kind": "media"
+  },
+  {
+    "id": 18,
+    "year": "2024",
+    "author": "周岭",
+    "read_title": "《认知觉醒》",
+    "title": "认知觉醒",
+    "kind": "book"
+  },
+  {
+    "id": 19,
+    "year": "2023",
+    "author": "朱江洪",
+    "read_title": "《朱江洪传记》",
+    "title": "朱江洪传记",
+    "kind": "book"
+  },
+  {
+    "id": 20,
+    "year": "2023",
+    "author": "董宝珍",
+    "read_title": "《熊市·价值投资的春天》",
+    "title": "熊市·价值投资的春天",
+    "kind": "book"
+  },
+  {
+    "id": 21,
+    "year": "2023",
+    "author": "马林",
+    "read_title": "《人性》[⏯](https://space.bilibili.com/111082383/channel/collectiondetail?sid=1134221)",
+    "title": "人性",
+    "kind": "media"
+  },
+  {
+    "id": 22,
+    "year": "2023",
+    "author": "吴毅",
+    "read_title": "《小镇喧嚣：一个乡镇政治运作的演绎与阐释》",
+    "title": "小镇喧嚣：一个乡镇政治运作的演绎与阐释",
+    "kind": "book"
+  },
+  {
+    "id": 23,
+    "year": "2023",
+    "author": "BeyondPod、艾勇",
+    "read_title": "《成为巴菲特》[⏯](https://www.xiaoyuzhoufm.com/episode/6323e21f599af9d465565892)",
+    "title": "成为巴菲特",
+    "kind": "media"
+  },
+  {
+    "id": 24,
+    "year": "2022",
+    "author": "John Steele Gordon",
+    "read_title": "《伟大的博弈》",
+    "title": "伟大的博弈",
+    "kind": "book"
+  },
+  {
+    "id": 25,
+    "year": "2021",
+    "author": "罗素",
+    "read_title": "《幸福之路》",
+    "title": "幸福之路",
+    "kind": "book"
+  },
+  {
+    "id": 26,
+    "year": "2021",
+    "author": "吴军",
+    "read_title": "《浪潮之巅》",
+    "title": "浪潮之巅",
+    "kind": "book"
+  },
+  {
+    "id": 27,
+    "year": "2021",
+    "author": "史铁生",
+    "read_title": "《命若琴弦》",
+    "title": "命若琴弦",
+    "kind": "book"
+  },
+  {
+    "id": 28,
+    "year": "2021",
+    "author": "吴军",
+    "read_title": "《全球科技通史》",
+    "title": "全球科技通史",
+    "kind": "book"
+  },
+  {
+    "id": 29,
+    "year": "2021",
+    "author": "周雪光",
+    "read_title": "《中国国家治理的制度逻辑》",
+    "title": "中国国家治理的制度逻辑",
+    "kind": "book"
+  },
+  {
+    "id": 30,
+    "year": "2020",
+    "author": "尤瓦尔·赫拉利",
+    "read_title": "《人类简史》",
+    "title": "人类简史",
+    "kind": "book"
+  },
+  {
+    "id": 31,
+    "year": "2020",
+    "author": "王守仁",
+    "read_title": "《传习录》",
+    "title": "传习录",
+    "kind": "book"
+  },
+  {
+    "id": 32,
+    "year": "2019",
+    "author": "释迦摩尼",
+    "read_title": "《楞严经》",
+    "title": "楞严经",
+    "kind": "book"
+  },
+  {
+    "id": 33,
+    "year": "2019",
+    "author": "释迦摩尼",
+    "read_title": "《维摩诘经》",
+    "title": "维摩诘经",
+    "kind": "book"
+  },
+  {
+    "id": 34,
+    "year": "2018",
+    "author": "林清玄",
+    "read_title": "《白雪少年》",
+    "title": "白雪少年",
+    "kind": "book"
+  },
+  {
+    "id": 35,
+    "year": "2018",
+    "author": "古斯塔夫・勒庞",
+    "read_title": "《乌合之众》",
+    "title": "乌合之众",
+    "kind": "book"
+  },
+  {
+    "id": 36,
+    "year": "2018",
+    "author": "威廉·薩默塞特·毛姆",
+    "read_title": "《月亮与六便士》",
+    "title": "月亮与六便士",
+    "kind": "book"
+  },
+  {
+    "id": 37,
+    "year": "2018",
+    "author": "毕淑敏",
+    "read_title": "《预约死亡》",
+    "title": "预约死亡",
+    "kind": "book"
+  },
+  {
+    "id": 38,
+    "year": "2018",
+    "author": "王小波",
+    "read_title": "《沉默的大多数》",
+    "title": "沉默的大多数",
+    "kind": "book"
+  },
+  {
+    "id": 39,
+    "year": "2017",
+    "author": "王小波",
+    "read_title": "《一只特立独行的猪》",
+    "title": "一只特立独行的猪",
+    "kind": "book"
+  }
+]

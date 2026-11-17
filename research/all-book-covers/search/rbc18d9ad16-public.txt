@@ -1,0 +1,171 @@
+Title: 超级鹿鼎公资料集 内...-淘宝Taobao | 天猫Tmall
+URL: https://www.taobao.com/list/item/M3RhM3JLOTAvcUw1WUdjNXZneGdKdz09.htm
+Published: N/A
+Author: N/A
+Highlights:
+超级鹿鼎公资料集 内...-淘宝Taobao | 天猫Tmall
+
+收藏宝贝
+
+超级鹿鼎公资料集 内...
+
+¥ 59.00
+
+店铺信息
+
+大道印记
+
+5.0 
+
+4.6 
+
+4.6 
+
+用户评价
+
+100 %
+
+好评率
+
+淘宝商品的好评率及分布是由用户真实购买后的历史评价数据计算得到。
+
+差评
+
+100%
+
+***
+
+2026.07.14 18:31
+
+该用户未及时主动评价，系统默认好评
+
+---
+
+Title: 《超级鹿鼎公资料集》---笔记 关于本册资料 超级鹿鼎公是一位长期保持无年度亏损的投资者。他的投资理念是:价值选股，趋势选时，估值定仓，波动降本。 鹿鼎... - 雪球
+URL: https://www.xueqiu.com/7800966662/286328543
+Published: 2018-10-10T00:00:00.000Z
+Author: 作者： 冬去又春来
+Highlights:
+《超级鹿鼎公资料集》---笔记 关于本册资料 超级鹿鼎公是一位长期保持无年度亏损的投资者。他的投资理念是:价值选股，趋势选时，估值定仓，波动降本。 鹿鼎... - 雪球
+
+# 《超级鹿鼎公资料集》---笔记
+
+## 作者：冬去又春来
+
+| 发布于: 2024-04-16 18:36 修改于: 2024-04-17 16:58 | 雪球 | 转发：21 | 回复：32 | 喜欢：205 |
+| --- | --- | --- | --- | --- |
+
+关于本册资料 超级鹿鼎公是一位长期保持无年度亏损的投资者。他的投资理念是:价值选股，趋势选时，估值定仓，波动降本。 鹿鼎公注重价值投资，也对技术分析着迷。他既像一位朴素的格雷厄姆式价值投资者，又是一位擅长运用“乌龟流”策略(如搬砖、做T等)的交易员。
+
+---
+
+Title: 超级投资 - Top 100件超级投资 - 2026年3月更新 - Taobao
+URL: https://www.taobao.com/list/product/%E8%B6%85%E7%BA%A7%E6%8A%95%E8%B5%84.htm
+Published: N/A
+Author: N/A
+Highlights:
+出版社名称
+
+中信出版集团人民邮电出版社中国人民大学出版社地震出版社
+
+...
+
+【正版现货】跟庄看盘就这几招第3版 实战技法必读全书 炒股金融投资畅销书籍 让善庄变你的超级理财服务生让恶庄变你的开路打手
+
+￥ 19.9
+
+约HKD $22.73
+
+4.9
+
+超级鹿鼎公资料集 内部学习雪球微博挖地瓜挖龙脉鹿鼎公投资语录
+
+￥ 59
+
+约HKD $67.38
+
+4.8
+
+...
+
+4.9
+
+超级鹿鼎公资料集 内部学习雪球微博挖地瓜挖龙脉鹿鼎公投资语录
+
+￥ 68
+
+约HKD $77.66
+
+5.0
+
+---
+
+Title: zyukyunman/vortex_quant
+URL: https://github.com/zyukyunman/vortex_quant
+Published: N/A
+Author: N/A
+Highlights:
+subgraph 参考层
+        TUSHARE[["[[Tushare全量数据接口参考表]]"]] --> A01
+        FACTOR[["[[因子研究与评测全流程说明]]"]] --> A03
+        COGALPHA[["[[CogAlpha因子研究落地路线]]"]] --> FACTOR
+        FACTOR_ARCHIVE[["[[因子研究档案]]"]] --> FACTOR
+        PAPERS[["[[论文学习资料]]"]] --> FACTOR
+        LUDINGGONG[["[[超级鹿鼎公资料集]]"]] --> CASE
+    end
+
+...
+
+**附录**：
+
+| 文档 | 说明 |
+|------|------|
+| [[Tushare全量数据接口参考表]] | Tushare 全部数据接口参考 |
+| [[因子研究与评测全流程说明]] | 因子研究的标准流程与评测方法 |
+| [[超级鹿鼎公资料集]] | 鹿鼎公投资体系 PDF 的 Obsidian 索引与策略提炼 |
+
+...
+
+| Skill | 用途 | 关联文档 |
+|-------|------|---------|
+| **Tushare** | 自然语言 → Tushare 数据获取与分析 | [[Tushare全量数据接口参考表]] |
+| **Factor Evaluation** | 新因子多周期能力评测 | [[因子研究与评测全流程说明]]、[[研究域设计说明书]] |
+| **Factor Mining Research** | CogAlpha-first 因子挖掘编排：资料/档案 → agent/recipe → quality/fitness → 评测与归档 | [[CogAlpha因子研究落地路线]]、[[因子研究与评测全流程说明]]、[[研究协作与产物治理]] |
+| **CogAlpha Factor Mining** | 基于 CogAlpha 的多 agent 因子生成、质量门禁、fitness、lineage 和进化研究工作流 | [[CogAlpha学习资料]]、[[CogAlpha因子研究落地路线]]、[[CogAlpha Agent体系设计]]、[[CogAlpha Quality Gate与Fitness规范]] |
+| **Factor Research Archive** | 因子研究 Obsidian 档案沉淀，记录好因子、坏因子、失败经验和 artifact 路径 | [[因子研究档案]]、[[因子研究档案规范]] |
+| **Goal Achievement Review** | 策略目标达成审查；未达标时生成下一轮研究动作 | [[实例策略开发流程]]、[[研究协作与产物治理]] |
+| **Earnings Forecast Drift** | 业绩预告公告后漂移策略研究与满仓 alpha 评级 | [[业绩预告漂移策略测试报告]]、[[因子研究与评测全流程说明]] |
+| **Earnings Forecast Live Handoff** | 业绩预告策略从 shadow 到 QMT bridge 的实盘交接工作流（状态探测、交接包、门禁判定） | [[用户手册]] §10、[[Mac虚拟机QMT实盘桥接方案]] |
+| **Strategy Development Experience** | 策略开发经验、防过拟合、可交易性、容量和报告归档方法论 | [[业绩预告漂移策略研究总结]]、[[因子研究与评测全流程说明]] |
+| **Dividend Yield Strategy** | 高股息率投资策略实现 | [[实例策略开发流程]]、[[策略域设计说明书]] |
+| **Ludinggong** | 鹿鼎公语录心法 + 价值选股、趋势选时、估值定仓、波动降本的量化研究框架 | [[超级鹿鼎公资料集]]、[[实例策略开发流程]]、[[策略域设计说明书]] |
+| **Volume Peak Ridge Valley** | 高频成交量峰岭谷因子构建 | [[因子研究与评测全流程说明]] |
+| **Feishu** | 飞书消息投递 | [[用户手册]] §7、[[AI-Agent可行性分析]] |
+| **Context7 MCP** | 实时文档查询 | [[AI-Agent可行性分析]] |
+| **Obsidian** | 知识库 vault 管理与维护 | [[Vortex 知识库|顶层 MOC]]、[[软件架构总览]]、[[产品原型总览]] |
+| **Mac QMT Bridge** | Mac 虚拟机接入国金 QMT/MiniQMT、qmt-bridge/xqshare/easytrader/EasyXT 选型与排障 | [[Mac虚拟机QMT实盘桥接方案]] |
+| **QMT Execution Readiness** | QMT 模拟盘/实盘前的开盘成交、委托回报、滑点、未成交和风控检查 | [[Mac虚拟机QMT实盘桥接方案]]、[[交易域设计说明书]] |
+| **AI 公司岗位 Skills** | 运营总协调、产品/UI、控制面、研究、CogAlpha、风控、执行、归档等岗位化智能体 | [[公司运营模型]]、[[Agent协作规格]] |
+| **AI 公司流程 Skills** | 状态简报、运行分诊、因子研究循环、通知路由、飞书移动控制、UI 原型验证、策略晋升、交易审查、事故复盘、周复盘 | [[工作台产品规格]]、[[运行与产物契约]] |
+
+...
+
+- 想了解产品全貌？→ [[产品原型总览]]
+- 想把 Vortex 做成单人 + AI 智能体量化公司操作系统？→ [[AI量化公司OS]]
+- 想看具体的动作规格？→ [[产品功能冻结文档]]
+- 想了解系统架构？→ [[软件架构总览]]
+- 想查看代码级设计？→ [[代码细节设计说明书]]
+- 想了解开发进度？→ [[全量开发计划]]
+- 想了解研究产物如何治理和晋升？→ [[研究协作与产物治理]]
+- 想了解研究员和工程怎么协作、不让实验污染核心仓库？→ [[研究协作与产物治理]]
+- 想学习怎么用？→ [[用户手册]]
+- 想做因子研究？→ [[CogAlpha因子研究落地路线]] + [[因子研究与评测全流程说明]] + [[因子研究档案]]
+- 想一起学习外部论文？→ [[论文学习资料]]
+- 想把 CogAlpha 变成 AI 因子研究工作流？→ [[CogAlpha因子研究落地路线]]
+- 想查已经研究过哪些好因子和坏因子？→ [[因子研究档案]]
+- 想做策略开发？→ [[策略域设计说明书]] + [[实例策略开发流程]]
+- 想看当前最强事件策略？→ [[业绩预告漂移策略测试报告]]
+- 想先确认开盘到底能不能买进去？→ `vortex strategy earnings-forecast opening-liquidity-review`
+- 想把 Mac 研究机接到 Windows MiniQMT 并做交接验收？→ [[用户手册]] §10（`vortex trade status` / `vortex trade quote` / `vortex strategy earnings-forecast live-handoff`）
+- 想在 Mac 上接国金 QMT / MiniQMT？→ [[Mac虚拟机QMT实盘桥接方案]]
+- 想用鹿鼎公语录指导量化研究？→ [[超级鹿鼎公资料集]]

@@ -1,0 +1,38 @@
+[
+  {
+    "asset": "white_oak_veneer",
+    "image_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_oak_veneer/white_oak_veneer_diff_1k.jpg",
+    "local_file": "/Users/zendu/Desktop/ymlog/research/bookshelf-style-concepts/materials/white_oak_veneer.jpg",
+    "source_url": "https://polyhaven.com/a/white_oak_veneer"
+  },
+  {
+    "asset": "american_walnut_veneer",
+    "image_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/american_walnut_veneer/american_walnut_veneer_diff_1k.jpg",
+    "local_file": "/Users/zendu/Desktop/ymlog/research/bookshelf-style-concepts/materials/american_walnut_veneer.jpg",
+    "source_url": "https://polyhaven.com/a/american_walnut_veneer"
+  },
+  {
+    "asset": "dark_wood",
+    "image_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/dark_wood/dark_wood_diff_1k.jpg",
+    "local_file": "/Users/zendu/Desktop/ymlog/research/bookshelf-style-concepts/materials/dark_wood.jpg",
+    "source_url": "https://polyhaven.com/a/dark_wood"
+  },
+  {
+    "asset": "smoked_walnut_veneer",
+    "image_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/smoked_walnut_veneer/smoked_walnut_veneer_diff_1k.jpg",
+    "local_file": "/Users/zendu/Desktop/ymlog/research/bookshelf-style-concepts/materials/smoked_walnut_veneer.jpg",
+    "source_url": "https://polyhaven.com/a/smoked_walnut_veneer"
+  },
+  {
+    "asset": "plaster_grey_04",
+    "image_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/plaster_grey_04/plaster_grey_04_diff_1k.jpg",
+    "local_file": "/Users/zendu/Desktop/ymlog/research/bookshelf-style-concepts/materials/plaster_grey_04.jpg",
+    "source_url": "https://polyhaven.com/a/plaster_grey_04"
+  },
+  {
+    "asset": "white_plaster_02",
+    "image_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_diff_1k.jpg",
+    "local_file": "/Users/zendu/Desktop/ymlog/research/bookshelf-style-concepts/materials/white_plaster_02.jpg",
+    "source_url": "https://polyhaven.com/a/white_plaster_02"
+  }
+]

@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "counts": {
+    "0": 1,
+    "1": 20,
+    "2": 25,
+    "3": 75,
+    "4": 72,
+    "5": 36,
+    "all": 228
+  },
+  "unlocked": 230,
+  "covers": 228,
+  "orientation": {
+    "mode": "vertical-rl",
+    "transform": "matrix(0, -1, 1, 0, 0, 0)"
+  },
+  "layouts": [
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "rows": 22,
+      "outside": []
+    },
+    {
+      "width": 900,
+      "scroll": 900,
+      "rows": 29,
+      "outside": []
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "rows": 33,
+      "outside": []
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "rows": 86,
+      "outside": []
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "rows": 86,
+      "outside": []
+    }
+  ],
+  "errors": [],
+  "failedAssets": []
+}

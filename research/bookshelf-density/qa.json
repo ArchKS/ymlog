@@ -1,0 +1,176 @@
+{
+  "status": "PASS",
+  "counts": {
+    "0": 1,
+    "1": 20,
+    "2": 25,
+    "3": 75,
+    "4": 72,
+    "5": 36,
+    "all": 228
+  },
+  "errors": [],
+  "failedAssets": [],
+  "layouts": [
+    {
+      "width": 1440,
+      "density": "loose",
+      "rows": 17,
+      "poses": [
+        "cover",
+        "spine",
+        "lean-spine",
+        "flat",
+        "lean-cover"
+      ]
+    },
+    {
+      "width": 1440,
+      "density": "normal",
+      "rows": 14,
+      "poses": [
+        "cover",
+        "spine",
+        "lean-spine",
+        "flat",
+        "lean-cover"
+      ]
+    },
+    {
+      "width": 1440,
+      "density": "compact",
+      "rows": 6,
+      "poses": [
+        "spine"
+      ]
+    },
+    {
+      "width": 900,
+      "density": "loose",
+      "rows": 29,
+      "poses": [
+        "cover",
+        "spine",
+        "lean-spine",
+        "flat",
+        "lean-cover"
+      ]
+    },
+    {
+      "width": 900,
+      "density": "normal",
+      "rows": 23,
+      "poses": [
+        "cover",
+        "spine",
+        "lean-spine",
+        "flat",
+        "lean-cover"
+      ]
+    },
+    {
+      "width": 900,
+      "density": "compact",
+      "rows": 9,
+      "poses": [
+        "spine"
+      ]
+    },
+    {
+      "width": 768,
+      "density": "loose",
+      "rows": 32,
+      "poses": [
+        "cover",
+        "spine",
+        "lean-spine",
+        "flat",
+        "lean-cover"
+      ]
+    },
+    {
+      "width": 768,
+      "density": "normal",
+      "rows": 27,
+      "poses": [
+        "cover",
+        "spine",
+        "lean-spine",
+        "flat",
+        "lean-cover"
+      ]
+    },
+    {
+      "width": 768,
+      "density": "compact",
+      "rows": 10,
+      "poses": [
+        "spine"
+      ]
+    },
+    {
+      "width": 390,
+      "density": "loose",
+      "rows": 86,
+      "poses": [
+        "cover",
+        "spine",
+        "lean-spine",
+        "flat",
+        "lean-cover"
+      ]
+    },
+    {
+      "width": 390,
+      "density": "normal",
+      "rows": 65,
+      "poses": [
+        "cover",
+        "spine",
+        "lean-spine",
+        "flat",
+        "lean-cover"
+      ]
+    },
+    {
+      "width": 390,
+      "density": "compact",
+      "rows": 22,
+      "poses": [
+        "spine"
+      ]
+    },
+    {
+      "width": 320,
+      "density": "loose",
+      "rows": 86,
+      "poses": [
+        "cover",
+        "spine",
+        "lean-spine",
+        "flat",
+        "lean-cover"
+      ]
+    },
+    {
+      "width": 320,
+      "density": "normal",
+      "rows": 80,
+      "poses": [
+        "cover",
+        "spine",
+        "lean-spine",
+        "flat",
+        "lean-cover"
+      ]
+    },
+    {
+      "width": 320,
+      "density": "compact",
+      "rows": 29,
+      "poses": [
+        "spine"
+      ]
+    }
+  ]
+}
