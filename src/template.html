@@ -1,0 +1,40 @@
+<!-- ai coding: 创建书单首页骨架并保留日期、页脚和悬浮按钮 2026/12/23: 09:13 -->
+<!doctype html>
+<html lang="zh-CN" class="read-page">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title | Zendu</title>
+  <link rel="canonical" href="$home">
+  <link rel="icon" href="./assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script type="application/json" id="booklist-config">$config</script>
+  <script defer src="./app.js"></script>
+  <script defer src="./book-merge.js"></script>
+</head>
+<body>
+  <main class="main-content fade-in-down-animation">
+    <article class="article-content-container">
+      <h1 class="article-title"><span class="title-hover-animation">$title</span></h1>
+      <div class="article-header">
+        <div class="article-meta-info article-date">
+          <span>
+            <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3.5" width="12" height="10.5" rx="1.5"/><path d="M2 6.5h12M5 2v3m6-3v3M5 9h1m2 0h1m2 0h1M5 11.5h1m2 0h1"/></svg>
+            创建日期：<time datetime="$create">$create</time>
+          </span>
+          <span>
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.1 7a6 6 0 1 1 1.6 5M2 3v4h4m2-2.5V8l2 1.3"/></svg>
+            最后更新：<time datetime="$update">$update</time>
+          </span>
+        </div>
+      </div>
+      <div class="article-content markdown-body">
+$content
+      </div>
+    </article>
+  </main>
+  <footer class="footer"><span>$years</span></footer>
+  <button type="button" class="mode-toggle-fixed eye-toggle-fixed" aria-label="显示隐藏内容" hidden></button>
+  <button type="button" class="mode-toggle-fixed tool-dark-light-toggle" aria-label="切换明暗模式" hidden></button>
+</body>
+</html>
